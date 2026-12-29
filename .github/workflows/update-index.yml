@@ -1,0 +1,36 @@
+name: Rebuild APT index
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'debs/**'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  rebuild-index:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Install index tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y dpkg-dev bzip2
+
+      - name: Rebuild Packages / Release
+        run: ./update-index.sh
+
+      - name: Commit updated index
+        run: |
+          git config user.name "6u678"
+          git config user.email "Gala45678@163.com"
+          git add Packages Packages.gz Packages.bz2 Release
+          if ! git diff --cached --quiet; then
+            git commit -m "ci: rebuild APT index"
+            git push
+          fi
