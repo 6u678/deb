@@ -6,3 +6,8 @@ Codename: main
 Architectures: iphoneos-arm64 iphoneos-arm64e
 Components: main
 Description: 备用Deb 个人 Sileo/APT 源
+
+Checksums-SHA256:
+ a0d8b67aae65a60c7f3f8e63014c51ba4364850569a32422ce5e0317b42b1733 5541 Packages
+ 1d1d23f92b373b8f3c7fa84b9c404821d7accda5c342d788860db0ea1862a519 1950 Packages.gz
+ 5e0434c883285bd341e3b2d4c966a7311b28e5bc0c13c22b1ebf5ed23ed72e07 2158 Packages.bz2

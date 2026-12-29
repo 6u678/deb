@@ -1,0 +1,136 @@
+Package: com.duo.modified
+Version: 1.0.8
+Architecture: iphoneos-arm64e
+Maintainer: Duo
+Installed-Size: 3324
+Depends: firmware (>= 15.0), firmware (<< 27.0), mobilesubstrate, preferenceloader
+Conflicts: com.82flex.singlevpn, iya.banana.iphoneduoicon
+Replaces: iya.banana.iphoneduoicon
+Provides: iya.banana.iphoneduoicon
+Filename: debs/com.duo.modified_1.0.8_iphoneos-arm64e.deb
+Size: 678278
+MD5sum: 49c7abb5b8802f325571f0e550a5292b
+SHA1: 1afc8d4ebf5664259440ea14c0a14f4ed30d72f7
+SHA256: 2ff90b55aa830d47dc7bf2bc069cf4279e8f87235eb6c3c11cd1c19344d85b4b
+Section: Tweaks
+Description: 仅保留右侧Duo的Lunora精简修改版。
+Name: Duo修改版
+
+Package: com.sbcpu.floating
+Version: 6.0
+Architecture: iphoneos-arm64e
+Installed-Size: 3444
+Depends: mobilesubstrate, preferenceloader
+Filename: debs/com.sbcpu.floating_6.0_iphoneos-arm64e-modified.deb
+Size: 837566
+MD5sum: 69f6c914ab1a6dd8e158d40f2d81f206
+SHA1: 17e3d7c5bb9cafcbc1fdfa91d16e4c75233b8b5d
+SHA256: d817f4942c371aadac0d4921a52dbe051c16cd278969058b1d2dfe83325f7b34
+Section: Tweaks
+Description: Cpu修改版：CPU、帧率、电池和系统状态浮窗；长按查看详细数据，支持充电管理、插件注入规则扫描与功能分类。保留系统与硬件热安全保护。（修复浮窗文字横屏不跟随，修复温控一些 bug，新增灵动岛保护开关，原双击浮窗打开设置改为双击浮窗锁定浮窗位置）
+Name: Cpu修改版
+
+Package: com.sbcpu.floating
+Version: 6.0
+Architecture: iphoneos-arm64e
+Installed-Size: 3444
+Depends: mobilesubstrate, preferenceloader
+Filename: debs/com.sbcpu.floating_6.0_iphoneos-arm64e.deb
+Size: 813308
+MD5sum: f371bc0d57198c51b75a96f513a231e3
+SHA1: d707e2c5ff0346928ffd705dd0f9d2cf19b84a04
+SHA256: b65c753a40dcac22426c512823d48600b6a3b5dd9e64fa7890707695cbf90ae7
+Section: Tweaks
+Description: CPU+：CPU、帧率、电池和系统状态浮窗；长按查看详细数据，支持充电管理、插件注入规则扫描与功能分类。保留系统与硬件热安全保护。（修复浮窗文字横屏不跟随，修复温控一些 bug，新增灵动岛保护开关，原双击浮窗打开设置改为双击浮窗锁定浮窗位置）
+Name: CPU+
+
+Package: iya.banana.iphoneduoicon
+Version: 1.0.8
+Architecture: iphoneos-arm64e
+Maintainer: Banana
+Installed-Size: 3380
+Depends: firmware (>= 15.0), firmware (<< 27.0), mobilesubstrate, preferenceloader
+Conflicts: com.82flex.singlevpn
+Filename: debs/iya.banana.iphoneduoicon_1.0.8_iphoneos-arm64e-final.deb
+Size: 701600
+MD5sum: 8161b5ed9ce81265e28dc1852068ec21
+SHA1: 088365220dcceeac0591e169a2589dec1dd47213
+SHA256: 922611fe722c93c9a97250e1fa9c10d532ee02cb1cb497bb04becda7519689df
+Section: Tweaks
+Description: Customizable glass status bar capsules (Right Duo only).
+Author: Banana
+Name: Lunora
+
+Package: iya.banana.iphoneduoicon
+Version: 1.0.8
+Architecture: iphoneos-arm64e
+Maintainer: Banana
+Installed-Size: 3588
+Depends: firmware (>= 15.0), firmware (<< 27.0), mobilesubstrate, preferenceloader
+Conflicts: com.82flex.singlevpn
+Filename: debs/iya.banana.iphoneduoicon_1.0.8_iphoneos-arm64e-slimmed.deb
+Size: 705624
+MD5sum: 7f7f933062cd6c68a1c115b23ae94405
+SHA1: afae5db94898c99a0e72be83309f5879831f6f00
+SHA256: 75b4d51a6c523baf6525c50fda54463dda4c4eaf21490ccd4b6fe7ff495520bb
+Section: Tweaks
+Description: Customizable glass status bar capsules (Right Duo only).
+Author: Banana
+Name: Lunora
+
+Package: iya.banana.iphoneduoicon
+Version: 1.0.8
+Architecture: iphoneos-arm64e
+Maintainer: Banana
+Installed-Size: 4664
+Depends: firmware (>= 15.0), firmware (<< 27.0), mobilesubstrate, preferenceloader
+Conflicts: com.82flex.singlevpn, com.ryannair05.audiosnapshotserver2
+Breaks: com.ryannair05.libmitsuha6 (<< 2.0)
+Replaces: com.ryannair05.audiosnapshotserver2
+Provides: com.ryannair05.audiosnapshotserver2 (= 2.1+lunora1)
+Filename: debs/iya.banana.iphoneduoicon_1.0.8_iphoneos-arm64e-trimmed.deb
+Size: 757252
+MD5sum: 276343e778e744830b9a786d9333c3cc
+SHA1: ca4998a8e30c56b3edd4baac3c80f7981ff22a71
+SHA256: fbec7011db1481f92d40721b5ff299cdd67474225bd0d4f103cadc03d2a214f3
+Section: Tweaks
+Description: Customizable glass status bar capsules with weather, media, notifications and mini Dock.
+Author: Banana
+Name: Lunora
+
+Package: iya.banana.iphoneduoicon
+Version: 1.0.9~beta8+duoplus
+Architecture: iphoneos-arm64
+Maintainer: Banana
+Installed-Size: 4476
+Depends: firmware (>= 15.0), firmware (<< 27.0), mobilesubstrate, preferenceloader
+Suggests: iya.banana.audioservice (>= 1.0.4)
+Conflicts: com.82flex.singlevpn
+Filename: debs/iya.banana.iphoneduoicon_1.0.9~beta8+duoplus_iphoneos-arm64.deb
+Size: 923776
+MD5sum: 6005bfa3c30ef8f04dd6066f66975f12
+SHA1: b5d79a66cef8386cef6a258bd5fa8e2622928ee5
+SHA256: 7ec6f8a9b8fe9974e57b92e770c84ee7aa9844e63c060add770de89be1547a88
+Section: Tweaks
+Description: 运行时锁死版 Duo+：仅保留右侧 Duo 模式，左侧及非右侧功能全部锁定关闭。
+Author: Banana
+Name: Duo+
+
+Package: iya.banana.iphoneduoicon
+Version: 999
+Architecture: iphoneos-arm64
+Maintainer: Banana
+Installed-Size: 4476
+Depends: firmware (>= 15.0), firmware (<< 27.0), mobilesubstrate, preferenceloader
+Suggests: iya.banana.audioservice (>= 1.0.4)
+Conflicts: com.82flex.singlevpn
+Filename: debs/iya.banana.iphoneduoicon_999_iphoneos-arm64.deb
+Size: 877926
+MD5sum: d288f71d41c76aeeeb442f4f10fd0656
+SHA1: de6e26a35815ae569c3ad45e547fa17216ee7454
+SHA256: 99c862ca9b1e095be6604faa032864a71b851ceb9b73562373ec372cc960e319
+Section: Tweaks
+Description: Customizable glass status bar capsules with weather, media, notifications and mini Dock.
+Author: Banana
+Name: Duo+
+
