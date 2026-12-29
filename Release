@@ -1,0 +1,8 @@
+Origin: 6u678
+Label: backup-deb
+Suite: stable
+Version: 1.0
+Codename: main
+Architectures: iphoneos-arm64 iphoneos-arm64e
+Components: main
+Description: 备用Deb 个人 Sileo/APT 源
