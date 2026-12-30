@@ -1,14 +1,20 @@
-# backup-deb（Sileo 源显示名：备份）
+# deb（Sileo 源显示名：备份）
 
 个人 iOS 越狱 deb 包备份源，供 Sileo 添加后直接下载安装。
-仓库地址名只能用英文/数字符号（`backup-deb`），Sileo 里显示的源名称为中文「备份」。
+仓库地址名只能用英文/数字符号（`deb`），Sileo 里显示的源名称为中文「备份」。
 
 ## Sileo 添加源
 
-源地址：
+短地址（GitHub Pages，推荐）：
 
 ```
-https://raw.githubusercontent.com/6u678/backup-deb/main/
+https://6u678.github.io/deb/
+```
+
+备用 raw 地址：
+
+```
+https://raw.githubusercontent.com/6u678/deb/main/
 ```
 
 操作：Sileo → 底部「Sources（软件源）」→ 右上角 **+** → 粘贴上面地址 → 添加，等待刷新完成。
@@ -27,7 +33,7 @@ https://raw.githubusercontent.com/6u678/backup-deb/main/
 
 仓库文件的增删在浏览器里操作（GitHub 官方 App 不支持上传/删除文件）：
 
-1. 浏览器打开 github.com 登录（账号 6u678）→ 进入 `backup-deb` → `debs/`；
+1. 浏览器打开 github.com 登录（账号 6u678）→ 进入 `deb` → `debs/`；
 2. 点进某个 deb → 右上角 🗑️ 删除；或用上传入口放入新 deb；
 3. 提交 Commit。
 
