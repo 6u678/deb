@@ -38,14 +38,15 @@ calc() {
 }
 
 {
-    echo "Origin: 6u678"
-    echo "Label: 备份"
+    echo "Origin: 青鸢"
+    echo "Label: 青鸢"
     echo "Suite: stable"
     echo "Version: 1.0"
     echo "Codename: main"
     echo "Architectures: iphoneos-arm64 iphoneos-arm64e"
     echo "Components: main"
-    echo "Description: 备份 · 个人 Sileo/APT 源"
+    echo "Description: 青鸢 · 个人 Sileo/APT 源"
+    echo "Icon: https://6u678.github.io/deb/CydiaIcon.png"
     echo ""
     echo "Checksums-SHA256:"
     calc Packages
