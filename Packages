@@ -56,12 +56,13 @@ Installed-Size: 1772
 Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
 Replaces: com.huayuarc.insulation, com.be-huge.insulation
 Filename: debs/温控.deb
-Size: 121040
-MD5sum: edf797fd1d4052f7ae3cff73bb2dfe89
-SHA1: 5bbf2fffe7dba3c0c1248624a8ab25f883d62941
-SHA256: 9a9663e7dbbc18fdfa72e503526e6bea2614d594bccc075c3993ff6f37acf75d
+Size: 121076
+MD5sum: 8784bafad55590d569d7267b68e0d207
+SHA1: 10de79fc187bb0a06662f6c46b158eb4f8bf4aae
+SHA256: b3e26b4a2b136289848421f2b3aaef56c0004e09687c7828091ec423d7366e79
 Section: Tweaks
 Description: 温控与电池管理工具：CPU 工况三档切换、抑制温控降频与暗屏、屏蔽温度弹窗、口袋高温与阳光暴晒防护、翻面自动锁屏、隐藏电池维修提示、智能停充、高性能模式。
+Author: 青鸢
 Name: 温控
 
 Package: com.qinyuan.memdisplay
