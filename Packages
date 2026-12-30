@@ -65,19 +65,19 @@ Description: 温控与电池管理工具：CPU 工况三档切换、抑制温控
 Name: 温控
 
 Package: com.qinyuan.memdisplay
-Version: 1.0.0
-Architecture: iphoneos-arm64e
+Version: 1.0.22
+Architecture: iphoneos-arm64
 Maintainer: 青鸢
 Installed-Size: 500
 Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
 Replaces: com.pipboy.tweak
 Filename: debs/内存显示.deb
-Size: 71628
-MD5sum: 6bcf4163e262aee60608092a8f2d51d2
-SHA1: b271a42f5d2f18352973675aa3dd03ff94bdef91
-SHA256: b5ae6a82fcda260e6b65a02c015983b7fcd59ffcb1ab55e660f4f9e0ee1b3cfe
+Size: 71324
+MD5sum: 323ea291c50ff7916b76b9279f6f668b
+SHA1: df1518efc2908275b15f887a93a581e0225f394c
+SHA256: c1cab4af232c0bcf808908c33b03b7dbbe423d7ffc14d800364482d445d1bd71
 Section: Tweaks
-Description: 多任务界面显示内存与存储用量。修改版。
+Description: 自娱自乐插件 - 关闭所有后台、内存/存储显示、白名单锁定、双击锁屏、显示网速等
 Author: 青鸢
 Icon: https://6u678.github.io/deb/icons/memdisplay.png
 Name: 内存显示
