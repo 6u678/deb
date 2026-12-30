@@ -17,23 +17,6 @@ Icon: https://chinesebuilding.club/pic/cydia.png
 Name: insulation_Cpu管理0.1.36_原版
 Sponsor: 搬运工
 
-Package: com.huayuarc.insulation
-Version: 1.2.0
-Architecture: iphoneos-arm64e
-Maintainer: 青鸢
-Installed-Size: 1772
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
-Replaces: com.huayuarc.insulation
-Filename: debs/温控.deb
-Size: 122688
-MD5sum: 3280b50d10635e1a7c1d46887f141776
-SHA1: f64afb3447160664c21af7491da0fd9591451a9e
-SHA256: 5d85f79c5396c5996163c1d82130d8de3662a3be3260ee490d3725da16e24ea2
-Section: Tweaks
-Description: 温控插件：CPU 模式切换（原生温控 / 模拟低电频率 / 防止温控降频）、防止温控暗屏、禁温度计弹窗、禁用口袋高温、锁定阳光暴晒、设备朝下自动锁屏、隐藏电池维修提示、智能停充、性能优先解除温控降频。作者：青鸢。
-Author: 青鸢
-Name: 温控
-
 Package: com.iosrxwy.qingtu
 Version: 0.1-1
 Architecture: iphoneos-arm64
@@ -80,6 +63,23 @@ Section: Tweaks
 Description: 桌面上直接查看 iPhone 的 App 崩溃报告（.ips）与内核 panic 记录，可点开看原文、一键汇总分享；清空时连系统原始文件一起删除，真正释放空间。不需要重启、不依赖后台。
 Author: 青鸢
 Name: 日志抓取
+
+Package: com.qinyuan.insulation
+Version: 1.2.0
+Architecture: iphoneos-arm64e
+Maintainer: 青鸢
+Installed-Size: 1772
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Replaces: com.huayuarc.insulation, com.be-huge.insulation
+Filename: debs/温控.deb
+Size: 121028
+MD5sum: 93bd964c6219fb98a5903cfa0961053d
+SHA1: 443c2242660b259b6e5342911630bad6356adcd5
+SHA256: 2f9716ffac85541bfc6aed8c8694160edde9f8905758583fd0953b1f530bca58
+Section: Tweaks
+Description: 温控插件：CPU 模式切换（原生温控 / 模拟低电频率 / 防止温控降频）、防止温控暗屏、禁温度计弹窗、禁用口袋高温、锁定阳光暴晒、设备朝下自动锁屏、隐藏电池维修提示、智能停充、性能优先解除温控降频。作者：青鸢。
+Author: 青鸢
+Name: 温控
 
 Package: com.sbcpu.floating
 Version: 999
