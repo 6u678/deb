@@ -72,13 +72,14 @@ Installed-Size: 500
 Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
 Replaces: com.pipboy.tweak
 Filename: debs/内存显示.deb
-Size: 68336
-MD5sum: 7907be8454321d82ba586971e97d8088
-SHA1: e204945feaf4ef5623d5c95ff3944d51c4e44141
-SHA256: 1baea009d88bf2a60eede985bdca077cb329c79e48e89d07e44c0b7645f8c203
+Size: 71640
+MD5sum: ba9df8cb58be4541061beb694bcd23f1
+SHA1: 02694755e986af2e5baf2bd108f37f4c8d02df10
+SHA256: 1541fec635fc0f2ef1a5d89e68dd531341efce0947ea5439bc59621d3a409a2a
 Section: Tweaks
 Description: 多任务界面显示内存与存储用量。本包为第三方修改版。
 Author: 青鸢
+Icon: https://6u678.github.io/deb/icons/memdisplay.png
 Name: 内存显示
 
 Package: com.sbcpu.floating
