@@ -20,20 +20,19 @@ Sponsor: 搬运工
 Package: com.huayuarc.insulation
 Version: 1.2.0
 Architecture: iphoneos-arm64e
-Maintainer: doimty
-Installed-Size: 2116
+Maintainer: 青鸢
+Installed-Size: 1772
 Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
 Replaces: com.huayuarc.insulation
-Filename: debs/insulation_1.2.0.deb
-Size: 167164
-MD5sum: d363922bb8fc7561ac3d454b46d28d87
-SHA1: 4592ff4befa9bb2d4c0d2f25b7b2a660098bb93c
-SHA256: 568b73cde7dc3c7eca7c0d4527ca82e1172549f36186cbe9e959e63e54505c01
+Filename: debs/温控.deb
+Size: 122688
+MD5sum: 3280b50d10635e1a7c1d46887f141776
+SHA1: f64afb3447160664c21af7491da0fd9591451a9e
+SHA256: 5d85f79c5396c5996163c1d82130d8de3662a3be3260ee490d3725da16e24ea2
 Section: Tweaks
-Description: 解除温控，一切从简即可。支持命令行切换模式：ins off（原生温控）/ ins low（低功耗）/ ins max（全性能）/ ins status（查看当前模式）。包含设备朝下自动锁屏、隐藏电池维修提示、SmartBatteryAPI 智能停充、性能优先（CLPC 配置档 + 不限频预算），以及 Battman 硬件信息页。
-Author: be-huge & doimty
-Icon: https://huayuarc.github.io/icon/Insulation.png
-Name: insulation_1.2.0
+Description: 温控插件：CPU 模式切换（原生温控 / 模拟低电频率 / 防止温控降频）、防止温控暗屏、禁温度计弹窗、禁用口袋高温、锁定阳光暴晒、设备朝下自动锁屏、隐藏电池维修提示、智能停充、性能优先解除温控降频。作者：青鸢。
+Author: 青鸢
+Name: 温控
 
 Package: com.iosrxwy.qingtu
 Version: 0.1-1
