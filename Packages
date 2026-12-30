@@ -163,24 +163,6 @@ Author: Traurige <hello@traurige.dev>
 Name: Eneko_1.4
 
 Package: iya.banana.iphoneduoicon
-Version: 1.0.9~beta8
-Architecture: iphoneos-arm64
-Maintainer: Banana
-Installed-Size: 4476
-Depends: firmware (>= 15.0), firmware (<< 27.0), mobilesubstrate, preferenceloader
-Suggests: iya.banana.audioservice (>= 1.0.4)
-Conflicts: com.82flex.singlevpn
-Filename: debs/duo0.9~beta8原版-arm64.deb
-Size: 782384
-MD5sum: 4a9578fab397fe737ba3345b9d9d757d
-SHA1: b5aa2211ba7db52e8bc4c264f78748d99f776577
-SHA256: a33fe6c920cf7bdc97771936bcefd0ccbe75aeded84a063b86782fb2008f45c4
-Section: Tweaks
-Description: Customizable glass status bar capsules with weather, media, notifications and mini Dock.
-Author: Banana
-Name: duo0.9~beta8原版-arm64
-
-Package: iya.banana.iphoneduoicon
 Version: 999
 Architecture: iphoneos-arm64
 Maintainer: Banana
@@ -197,4 +179,22 @@ Section: Tweaks
 Description: Customizable glass status bar capsules with weather, media, notifications and mini Dock.
 Author: Banana
 Name: Duo+_999
+
+Package: iya.banana.iphoneduoicon.beta8
+Version: 1.0.9~beta8
+Architecture: iphoneos-arm64
+Maintainer: Banana
+Installed-Size: 4476
+Depends: firmware (>= 15.0), firmware (<< 27.0), mobilesubstrate, preferenceloader
+Suggests: iya.banana.audioservice (>= 1.0.4)
+Conflicts: com.82flex.singlevpn, iya.banana.iphoneduoicon
+Filename: debs/duo0.9~beta8原版-arm64.deb
+Size: 782382
+MD5sum: 9bf0f3350589f9eefd3c3d51036d030d
+SHA1: 5d9d95559dc6212c0680e8431fab2a0dfa46b869
+SHA256: 06c0290273853732d24a4a476f3b0a391d6659b3082e0574018cfdc180b07255
+Section: Tweaks
+Description: Customizable glass status bar capsules with weather, media, notifications and mini Dock.
+Author: Banana
+Name: duo0.9~beta8原版-arm64
 
