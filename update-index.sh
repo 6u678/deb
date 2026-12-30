@@ -4,6 +4,29 @@ set -e
 cd "$(dirname "$0")"
 
 dpkg-scanpackages -m debs /dev/null > Packages
+
+# 显示名一律用上传时的原始文件名（去掉 .deb 后缀），不采用 deb 内部 control 的 Name
+awk -v RS='\n\n' '
+{
+  stem=""; n=split($0, lines, "\n"); nameDone=0
+  for (i=1; i<=n; i++) {
+    if (lines[i] ~ /^Filename: /) {
+      fn=substr(lines[i], 11)
+      sub(/^.*\//, "", fn)
+      stem=fn; sub(/\.deb$/, "", stem)
+    }
+  }
+  if (stem=="") { printf "%s\n\n", $0; next }
+  for (i=1; i<=n; i++) {
+    if (lines[i] ~ /^Name: /) { lines[i]="Name: " stem; nameDone=1 }
+  }
+  if (!nameDone) { lines[n+1]="Name: " stem }
+  out=""; m=0
+  for (i in lines) { m++ }
+  for (i=1; i<=m; i++) out=out lines[i] (i<m?"\n":"")
+  printf "%s\n\n", out
+}' Packages > Packages.tmp && mv Packages.tmp Packages
+
 gzip -kf Packages
 bzip2 -kf Packages
 
