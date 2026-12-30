@@ -34,15 +34,14 @@ Name: 5.02版轻图0.11
 Package: com.qingyuan.applogcatcher
 Version: 1.1.7
 Architecture: iphoneos-arm64e
-Maintainer: 青鸢
 Installed-Size: 120
 Conflicts: com.doubao.applogcatcher
 Replaces: com.doubao.applogcatcher
 Filename: debs/日志抓取.deb
-Size: 41888
-MD5sum: 9978029ab27ff7082977453c92dc16ce
-SHA1: d3d2dc40ef332ad99ed41a5d142c430855d2914c
-SHA256: e1339846369adcc35eba20a04e6c7ee0bfef91aea95e9729c771b0715f37af07
+Size: 41880
+MD5sum: 4b4a23c2d2008b345a800939afd1053a
+SHA1: f130b0f2efbbcb23dd0a813ec36ccdc28fb1c298
+SHA256: 40b242ea85076fa3bcded8fa76a5c9dcf7f633d91036919a58bed41f53804749
 Section: Tweaks
 Description: 桌面上直接查看 iPhone 的 App 崩溃报告（.ips）与内核 panic 记录，可点开看原文、一键汇总分享；清空时连系统原始文件一起删除，真正释放空间。不需要重启、不依赖后台。
 Name: 日志抓取
@@ -50,15 +49,14 @@ Name: 日志抓取
 Package: com.qinyuan.insulation
 Version: 1.2.0
 Architecture: iphoneos-arm64e
-Maintainer: 青鸢
 Installed-Size: 1772
 Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
 Replaces: com.huayuarc.insulation, com.be-huge.insulation
 Filename: debs/温控.deb
-Size: 121080
-MD5sum: 1e8e597eb1b304efdc37a36af0ad0357
-SHA1: 6c623013e252b6ee53e506863459437f9b545520
-SHA256: 72fb66ce81507ec89339aa77ee49c8e6d963e3e75901f0378623f1ec352705eb
+Size: 121076
+MD5sum: 38e173d9d56b58b1e3c2c11d3a061db8
+SHA1: 925016d36e378466c76851e032955a0a39ca38ad
+SHA256: 4e3b4e219bb511adba7aa498962d389f1e5c4b8e49892cc49be93670d026525d
 Section: Tweaks
 Description: 温控与电池管理工具：CPU 工况三档切换、抑制温控降频与暗屏、屏蔽温度弹窗、口袋高温与阳光暴晒防护、翻面自动锁屏、隐藏电池维修提示、智能停充、高性能模式。
 Name: 温控
@@ -66,15 +64,14 @@ Name: 温控
 Package: com.qinyuan.memdisplay
 Version: 1.0.22
 Architecture: iphoneos-arm64
-Maintainer: 青鸢
 Installed-Size: 500
 Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
 Replaces: com.pipboy.tweak
 Filename: debs/内存显示.deb
-Size: 71240
-MD5sum: 7f6031dc66e3d0f8a4159bf609360257
-SHA1: 025a308f449d3df3f29936c3ac9c7d6cc34a9070
-SHA256: 34cf0f6fa4acb02aa739f341cd45b61f3fc48027ae5663aef296226414009945
+Size: 71224
+MD5sum: 51e840ab7ebd97ce6196a32cb1dde4a6
+SHA1: df070dd227ba7c90f4ad627c64f80aa0f6850211
+SHA256: b135f2f7aa787ada0929c31737b59314358dcf0eada2f8a0ff5ef9edf22acdb1
 Section: Tweaks
 Description: 自娱自乐插件 - 关闭所有后台、内存/存储显示、白名单锁定、双击锁屏、显示网速等
 Icon: https://6u678.github.io/deb/icons/memdisplay.png
