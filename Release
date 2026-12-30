@@ -1,13 +1,13 @@
 Origin: 6u678
-Label: backup-deb
+Label: 备份
 Suite: stable
 Version: 1.0
 Codename: main
 Architectures: iphoneos-arm64 iphoneos-arm64e
 Components: main
-Description: 备用Deb 个人 Sileo/APT 源
+Description: 备份 · 个人 Sileo/APT 源
 
 Checksums-SHA256:
  e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 0 Packages
- ccb29ee4182b0d67825f3e891bd20975341214a7c723b15856426748981e7097 29 Packages.gz
+ 1d05aeea7d32d2bf4f8e05d294bf6f58d14e5b930d3c64b4fd8182b7fa4a2667 29 Packages.gz
  d3dda84eb03b9738d118eb2be78e246106900493c0ae07819ad60815134a8058 14 Packages.bz2

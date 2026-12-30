@@ -1,6 +1,7 @@
-# backup-deb（备用Deb · Sileo/APT 源）
+# backup-deb（Sileo 源显示名：备份）
 
 个人 iOS 越狱 deb 包备份源，供 Sileo 添加后直接下载安装。
+仓库地址名只能用英文/数字符号（`backup-deb`），Sileo 里显示的源名称为中文「备份」。
 
 ## Sileo 添加源
 

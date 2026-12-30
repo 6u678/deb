@@ -16,13 +16,13 @@ calc() {
 
 {
     echo "Origin: 6u678"
-    echo "Label: backup-deb"
+    echo "Label: 备份"
     echo "Suite: stable"
     echo "Version: 1.0"
     echo "Codename: main"
     echo "Architectures: iphoneos-arm64 iphoneos-arm64e"
     echo "Components: main"
-    echo "Description: 备用Deb 个人 Sileo/APT 源"
+    echo "Description: 备份 · 个人 Sileo/APT 源"
     echo ""
     echo "Checksums-SHA256:"
     calc Packages
