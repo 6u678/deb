@@ -5,16 +5,8 @@
 
 ## Sileo 添加源
 
-短地址（GitHub Pages，推荐）：
-
 ```
 https://6u678.github.io/deb/
-```
-
-备用 raw 地址：
-
-```
-https://raw.githubusercontent.com/6u678/deb/main/
 ```
 
 操作：Sileo → 底部「Sources（软件源）」→ 右上角 **+** → 粘贴上面地址 → 添加，等待刷新完成。
