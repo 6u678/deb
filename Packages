@@ -17,21 +17,6 @@ Icon: https://chinesebuilding.club/pic/cydia.png
 Name: insulation_Cpu管理0.1.36_原版
 Sponsor: 搬运工
 
-Package: com.doubao.applogcatcher
-Version: 1.1.5
-Architecture: iphoneos-arm64e
-Maintainer: Doubao
-Installed-Size: 120
-Filename: debs/日志抓取_1.1.5.deb
-Size: 41760
-MD5sum: c53294d3c319de7c9f3f2f9fecaf5fae
-SHA1: 84443f81e65a7de630e50073f5ab275a85a9bc7c
-SHA256: 655469496a554372e67994f5a4960723d70d256e8bd4b67be70dd9be10bd5115
-Section: Tweaks
-Description: 在「设置」里抓取 App 日志的越狱插件：NSLog / stderr 实时输出、崩溃现场（信号 + 调用栈）、系统崩溃报告（.ips / .panic）与设备重启记录，一键打包导出 zip。
-Author: Doubao
-Name: 日志抓取_1.1.5
-
 Package: com.huayuarc.insulation
 Version: 1.2.0
 Architecture: iphoneos-arm64e
@@ -79,6 +64,23 @@ Section: Tweaks
 Description: 自娱自乐插件 - 关闭所有后台、内存/存储显示、白名单锁定、双击锁屏、显示网速等
 Author: PipBoy Dev
 Name: 哔哔小子-1.0.22
+
+Package: com.qingyuan.applogcatcher
+Version: 1.1.7
+Architecture: iphoneos-arm64e
+Maintainer: 青鸢
+Installed-Size: 120
+Conflicts: com.doubao.applogcatcher
+Replaces: com.doubao.applogcatcher
+Filename: debs/日志抓取.deb
+Size: 41840
+MD5sum: a03a99842c5a8ce826239ce9367cbb4c
+SHA1: 94ca729c75d2fb9ef7ad16cc63475af1c9b00337
+SHA256: 485e5e007d5899b5123bbf40a8d6e70e81bead95891b1827cdcc05d1946d8b6a
+Section: Tweaks
+Description: 桌面上直接查看 iPhone 的 App 崩溃报告（.ips）与内核 panic 记录，可点开看原文、一键汇总分享；清空时连系统原始文件一起删除，真正释放空间。不需要重启、不依赖后台。
+Author: 青鸢
+Name: 日志抓取
 
 Package: com.sbcpu.floating
 Version: 999
