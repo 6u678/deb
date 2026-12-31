@@ -1,3 +1,54 @@
+Package: byg.iosios.net.insulation
+Version: 0.1.36
+Architecture: iphoneos-arm64e
+Maintainer: 搬运工
+Installed-Size: 628
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: firmware (>= 15.0)
+Filename: debs/insulation_Cpu管理0.1.36原版.deb
+Size: 65764
+MD5sum: dfcd9a16221a5307130c96490d40fd77
+SHA1: 83a0ba0cc5780c38a1c719489fbd1ad3580264c4
+SHA256: 169f6174d55f59b355413a99cf08aa17b147e29301c54297555ad28d3b21ea59
+Section: 系统增强
+Description: 解除温控，一切从简即可。感谢作者开发，搬运工源水友LF分享！
+Author: be-huge
+Icon: https://chinesebuilding.club/pic/cydia.png
+Name: insulation_Cpu管理0.1.36原版
+Sponsor: 搬运工
+
+Package: com.huayuarc.insulation
+Version: 1.2.0
+Architecture: iphoneos-arm64e
+Maintainer: doimty
+Installed-Size: 2116
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Replaces: com.huayuarc.insulation
+Filename: debs/insulation_1.2.0.deb
+Size: 167164
+MD5sum: d363922bb8fc7561ac3d454b46d28d87
+SHA1: 4592ff4befa9bb2d4c0d2f25b7b2a660098bb93c
+SHA256: 568b73cde7dc3c7eca7c0d4527ca82e1172549f36186cbe9e959e63e54505c01
+Section: Tweaks
+Description: 解除温控，一切从简即可。支持命令行切换模式：ins off（原生温控）/ ins low（低功耗）/ ins max（全性能）/ ins status（查看当前模式）。包含设备朝下自动锁屏、隐藏电池维修提示、SmartBatteryAPI 智能停充、性能优先（CLPC 配置档 + 不限频预算），以及 Battman 硬件信息页。
+Author: be-huge & doimty
+Icon: https://huayuarc.github.io/icon/Insulation.png
+Name: insulation_1.2.0
+
+Package: com.iosrxwy.qingtu
+Version: 0.1-1
+Architecture: iphoneos-arm64
+Depends: firmware (>= 5.0), mobilesubstrate
+Filename: debs/5.02版轻图0.11-.deb
+Size: 149058
+MD5sum: c55fff6cc72b2012e180996f07940f4f
+SHA1: 43412e6dea679445d2f158ffdf692e22238b63ed
+SHA256: dc79280e525c69747ddccbe04ebaa6728666f487cece7877eae38932d509becf
+Section: System
+Priority: optional
+Author: 君临
+Name: 5.02版轻图0.11-
+
 Package: com.qingyuan.applogcatcher
 Version: 1.1.9
 Architecture: iphoneos-arm64e
@@ -12,4 +63,155 @@ SHA256: 261da623f51cb3d83e4236db436c3fe87f4ee05115f0799a66a09ee6d296ca6d
 Section: 青鸢
 Description: 桌面上直接查看 iPhone 的 App 崩溃报告（.ips）与内核 panic 记录，可点开看原文、一键汇总分享；清空时连系统原始文件一起删除，真正释放空间。不需要重启、不依赖后台。
 Name: 日志抓取
+
+Package: com.qinyuan.memdisplay
+Version: 1.0.22
+Architecture: iphoneos-arm64
+Installed-Size: 500
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Replaces: com.pipboy.tweak
+Filename: debs/内存显示.deb
+Size: 67720
+MD5sum: 6f5c2311cdd377d91d2eee7dfdddda45
+SHA1: 4965b5d6a9376df0fbef40f13922fc3ceabbfe19
+SHA256: f5b7d7f410b5caf93d1dfc38e04fb718da88309efdd83488dbb0dea757ff9b2d
+Section: 青鸢
+Description: 自娱自乐插件 - 关闭所有后台、内存/存储显示、白名单锁定、双击锁屏、显示网速等
+Icon: https://6u678.github.io/deb/icons/memdisplay.png
+Name: 内存显示
+
+Package: com.sbcpu.floating
+Version: 999
+Architecture: iphoneos-arm64e
+Installed-Size: 3444
+Depends: mobilesubstrate, preferenceloader
+Filename: debs/CPU+修改版-999.deb
+Size: 816870
+MD5sum: c0920b8b8c10ddccb3564eb2d5b88bf7
+SHA1: aeb642962c4bb6431c9f9cb99846598fd2b73467
+SHA256: d1eeb29faab70f3c245bc29633e5cc672ab6097e37551f04205a703711fb1d76
+Section: Tweaks
+Description: CPU+：CPU、帧率、电池和系统状态浮窗；长按查看详细数据，支持充电管理、插件注入规则扫描与功能分类。保留系统与硬件热安全保护。（修复浮窗文字横屏不跟随，修复温控一些 bug，新增灵动岛保护开关，原双击浮窗打开设置改为双击浮窗锁定浮窗位置）
+Name: CPU+修改版-999
+
+Package: com.wxhbts.carbridge13-rootless
+Version: 2.0.14
+Architecture: iphoneos-arm64
+Maintainer: leftyfl1p
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 13.0), preferenceloader, com.opa334.altlist (>= 1.0.10)
+Conflicts: com.leftyfl1p.carplay, com.eason.carplay, com.eason.carplay.ios11, com.cortex.carplayenable, xyz.cypwn.carbridge13, com.leftyfl1p.carbridge13
+Filename: debs/CarPlay互联.deb
+Size: 434932
+MD5sum: 80db492c23126953128fcc4aa615b033
+SHA1: 1501a2bb64c28bdcdff975a724057d37a6aa937c
+SHA256: 7d39ed5f218995f09fd05b2dd79ba5d7f33222dfc4d91d29897545d155f8cf90
+Section: 常用插件
+Description: 解锁CarPlay App限制
+Author: leftyfl1p
+Depiction: https://apt.wxhbts.com/view/10564
+Icon: https://apt.wxhbts.com/icon/%E5%B8%B8%E7%94%A8%E6%8F%92%E4%BB%B6.png
+Name: CarPlay互联
+Sileodepiction: https://apt.wxhbts.com/sileo/10564
+
+Package: com.xx.baiduhook
+Version: 1.0.2
+Architecture: iphoneos-arm64
+Maintainer: x✨
+Installed-Size: 356
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: debs/百度地图1.02.deb
+Size: 124518
+MD5sum: d0cb211557aeec5a9b9ee6934154aeda
+SHA1: 29d5d239c353e3658169fb214dd5b38a873800d7
+SHA256: 8cf2629077db9a092a80181dbbc822c0807e773d082bf1d6b4af4606558099bd
+Section: Tweaks
+Description: 功能默认开启 | 移除一些无用的悬浮 广告 板块 移除底部tab | 如果需要某功能 可以长按设置界面1-2秒出菜单自行关闭 || 1.0.2更新内容：新版支持
+Author: x✨
+Name: 百度地图1.02
+
+Package: com.yourepo.cydiageek.byelowpoweralert
+Version: 1.0.1
+Architecture: iphoneos-arm64e
+Maintainer: CydiaGeek <lucaluca86@aol.com>
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate
+Filename: debs/移除低电量提示_1.0.1.deb
+Size: 4326
+MD5sum: 7167cbbb9db8ee3ab4177782c992f934
+SHA1: c6e5db0dfaa6fa16ced94066ccd93b7b0ce1e8a0
+SHA256: 5f7be18bc64904dd6731fd612654200454757ff386bfac6f34d78d185db86424
+Section: Tweaks
+Description: Disable Low Power Alert!
+Author: CydiaGeek <lucaluca86@aol.com>
+Name: 移除低电量提示_1.0.1
+
+Package: dev.traurige.eneko
+Version: 1.4
+Architecture: iphoneos-arm64
+Maintainer: Traurige <hello@traurige.dev>
+Installed-Size: 400
+Depends: firmware (>= 14.0), mobilesubstrate, preferenceloader, com.mrgcgamer.libgcuniversal
+Conflicts: love.litten.eneko
+Filename: debs/Eneko_1.4.deb
+Size: 29412
+MD5sum: 5f8443d3c14f4aae25ca21afcfbbd111
+SHA1: d6058f80495ba85ed95dbe2fdd16b157cd9a0cdc
+SHA256: 4de3760346d7c2baed4f200f38c60e1d2ae735406ec62b27ed3f45f9831f1eb1
+Section: Tweaks
+Description: Live wallpapers for iOS
+Author: Traurige <hello@traurige.dev>
+Name: Eneko_1.4
+
+Package: iya.banana.iphoneduoicon
+Version: 1.0.9~beta8
+Architecture: iphoneos-arm64
+Maintainer: Banana
+Installed-Size: 4476
+Depends: firmware (>= 15.0), firmware (<< 27.0), mobilesubstrate, preferenceloader
+Suggests: iya.banana.audioservice (>= 1.0.4)
+Conflicts: com.82flex.singlevpn
+Filename: debs/Duo_1.0.9~beta8_原版.deb
+Size: 782384
+MD5sum: 4a9578fab397fe737ba3345b9d9d757d
+SHA1: b5aa2211ba7db52e8bc4c264f78748d99f776577
+SHA256: a33fe6c920cf7bdc97771936bcefd0ccbe75aeded84a063b86782fb2008f45c4
+Section: Tweaks
+Description: Customizable glass status bar capsules with weather, media, notifications and mini Dock.
+Author: Banana
+Name: Duo_1.0.9~beta8_原版
+
+Package: iya.banana.iphoneduoicon
+Version: 999
+Architecture: iphoneos-arm64
+Maintainer: Banana
+Installed-Size: 4476
+Depends: firmware (>= 15.0), firmware (<< 27.0), mobilesubstrate, preferenceloader
+Suggests: iya.banana.audioservice (>= 1.0.4)
+Conflicts: com.82flex.singlevpn
+Filename: debs/Duo+修改版_999.deb
+Size: 877926
+MD5sum: d288f71d41c76aeeeb442f4f10fd0656
+SHA1: de6e26a35815ae569c3ad45e547fa17216ee7454
+SHA256: 99c862ca9b1e095be6604faa032864a71b851ceb9b73562373ec372cc960e319
+Section: Tweaks
+Description: Customizable glass status bar capsules with weather, media, notifications and mini Dock.
+Author: Banana
+Name: Duo+修改版_999
+
+Package: org.coolstar.sileo
+Version: 2.5.1-15
+Architecture: iphoneos-arm64e
+Maintainer: Amy While <me@anamy.gay>
+Depends: firmware (>= 11.0), firmware(>=12.2) | org.swift.libswift (>=5.0), coreutils (>= 8.30-1), dpkg (>= 1.19.4-1), apt (>= 1.8.2), libzstd1
+Filename: debs/sileo_2.5.1-15.deb
+Size: 3792496
+MD5sum: 143bb420c65a479da48e3a9bf07c37c8
+SHA1: 51a8fee679596dfb7c11d84cc81c81172aa82a5a
+SHA256: ece882d3ab7dbb2718cca04b790465e759d8e8408bfe4241888ed436d02f9ce0
+Section: Packaging
+Description: A modern APT package manager frontend
+Author: Amy While <me@anamy.gay>
+Icon: https://getsileo.app/img/icon.png
+Name: sileo_2.5.1-15
+Sileodepiction: https://featuredpage.getsileo.app/depiction.json
 
