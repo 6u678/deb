@@ -71,10 +71,10 @@ Installed-Size: 500
 Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
 Replaces: com.pipboy.tweak
 Filename: debs/内存显示.deb
-Size: 67720
-MD5sum: 6f5c2311cdd377d91d2eee7dfdddda45
-SHA1: 4965b5d6a9376df0fbef40f13922fc3ceabbfe19
-SHA256: f5b7d7f410b5caf93d1dfc38e04fb718da88309efdd83488dbb0dea757ff9b2d
+Size: 67588
+MD5sum: 309a85c6ea39ff3b3894c69da386f822
+SHA1: 77fab307f01778c59a48f69c231f254c33baf133
+SHA256: 2707c84fdd77c9948467d133d102c9592cf901e961653b931ca8254fc2aa59aa
 Section: 青鸢
 Description: 自娱自乐插件 - 关闭所有后台、内存/存储显示、白名单锁定、双击锁屏、显示网速等
 Icon: https://6u678.github.io/deb/icons/memdisplay.png
