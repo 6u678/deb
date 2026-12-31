@@ -1,14 +1,14 @@
 Package: com.qingyuan.applogcatcher
-Version: 1.1.8
+Version: 1.1.9
 Architecture: iphoneos-arm64e
 Installed-Size: 120
 Conflicts: com.doubao.applogcatcher
 Replaces: com.doubao.applogcatcher
 Filename: debs/日志抓取.deb
-Size: 42776
-MD5sum: 4f18e7d8df1f0675cedeb643b66f8b4a
-SHA1: 0b9869f01e7f566f316e640a7f1702b37d7549f1
-SHA256: b6136d58182c3e0be4ad3fe3135fd9f23ba0d3af794aa30f845b5e87ef102d84
+Size: 43024
+MD5sum: f16918e1e3d5afc72856186e07d7dafb
+SHA1: c9a2baa5d0986fe0b184cea663ca04a1508a1c6b
+SHA256: c944562782609fb6ff9453f1f00a7875163c298833ac5d1a3130c85fcd1501c4
 Section: Tweaks
 Description: 桌面上直接查看 iPhone 的 App 崩溃报告（.ips）与内核 panic 记录，可点开看原文、一键汇总分享；清空时连系统原始文件一起删除，真正释放空间。不需要重启、不依赖后台。
 Name: 日志抓取
