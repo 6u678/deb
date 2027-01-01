@@ -472,13 +472,13 @@ Description: 桌面上直接查看 iPhone 的 App 崩溃报告（.ips）与内�
 Name: 日志抓取
 
 Package: com.qingyuan.residuecleaner
-Version: 1.0.1
+Version: 1.0.2
 Architecture: iphoneos-arm64e
 Filename: debs/残留清理.deb
-Size: 23724
-MD5sum: 5f2e8b2e6c54141f64f6a465d62ed40e
-SHA1: 0f491419f141fb892de97409fd91e99879a41b60
-SHA256: 4272a7d761c19d756ac2d964a4ba276a6c9c4ca615a237b0f458c313243174d5
+Size: 23768
+MD5sum: f579b56fb5c041ed2513698ad29411fc
+SHA1: 180d187d93b399d9b441fe5b6963a21b5183a417
+SHA256: fc5755b9597bc2f597e2d2ddfe6bd735dbc8240456afab177c83c44be6be9ea3
 Section: 青鸢
 Description: 扫描越狱插件卸载后遗留的 dylib、设置面板、守护进程等残留，对照 dpkg 已安装清单逐项列出，确认后清除；引导层与系统库自动保留。
 Name: 残留清理
@@ -626,7 +626,7 @@ Description: 抖音消息防撤回
  * 屏蔽输入状态
  * 无限看闪照
  * 好友交换作弊
- * 插件位于抖音设置�
+ * 插件位于抖音设置内
 Author: vita
 Icon: https://TrollStoreX.Github.io/sileodepiction/Yuki/icon.png
 Name: 抖音防撤回
