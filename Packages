@@ -14,27 +14,6 @@ Author: 来一杯82年的拉菲
 Icon: https://repo.cypwn.xyz/packages/TouchVis- Rootless/icon.png
 Name: 触摸轨迹
 
-Package: ai.akemi.appsyncunified
-Version: 116.0
-Architecture: iphoneos-arm64
-Maintainer: Karen/あけみ <karen@akemi.ai>
-Installed-Size: 668
-Depends: firmware (>= 5.0), mobilesubstrate (>= 0.9.5100), firmware (<= 18.2)
-Conflicts: us.hackulo.appsync50, us.hackulo.appsync50plus, com.hackyouriphone.appsync7, com.teiron.ppsync, appsync50plus2.25pp, com.linusyang.appsync, com.sull.appsyncunified, com.sull.appsyncunifiedbeta, com.xsellize.appsync50, com.xsellize.appsync50plus, appsync50plus.178, appsync50plus2.178, cydia.net.angelxwind.appsyncunified, com.ifucker.appsync, com.sexyphonetech.appsyncunified, appsyncunifiedofficial, org.digbick.asufixed, cn.mingmei.asu623517234615234813, technology.goated.appsync, technology.goated.appsyncunified, vaginalfisting.appsynctool, science.xnu.substitute, akemi.appsink, akemi.appsyncunifed, akemi.appsyncunifed2, akemi.appsyncunifedpatched, appsyncpatched, appsyncrootless, weaponized.autism.technology.appsyncunified, ellekit (< 1.1)
-Replaces: us.hackulo.appsync50, net.angelxwind.appsyncunified
-Provides: appsync, net.angelxwind.appsyncunified
-Filename: debs/关闭签名.deb
-Size: 49472
-MD5sum: d6a31911e878b83e47c6525fa29ecef1
-SHA1: d00d2667c0d5421dddfc70a2734f1d63b972a535
-SHA256: 2bdaac72a6d1b006309b7dd28f51b1e3d351d3d8758fc9f08ca670f1d71eb382
-Section: Tweaks
-Homepage: https://cydia.akemi.ai/
-Description: Enables the ability to install unsigned/fakesigned iOS applications.
-Author: Karen/あけみ, Linus Yang <karen@akemi.ai>
-Depiction: https://cydia.akemi.ai/?page/ai.akemi.appsyncunified
-Name: 关闭签名
-
 Package: byg.iosios.net.april
 Version: 3.1
 Architecture: iphoneos-arm64
@@ -647,7 +626,7 @@ Description: 抖音消息防撤回
  * 屏蔽输入状态
  * 无限看闪照
  * 好友交换作弊
- * 插件位于抖音设置�
+ * 插件位于抖音设置内
 Author: vita
 Icon: https://TrollStoreX.Github.io/sileodepiction/Yuki/icon.png
 Name: 抖音防撤回
@@ -719,28 +698,6 @@ Section: Utilities
 Description: 全盘扫描清理工具（IPA/DEB/缓存/日志/孤儿容器/残留插件/dpkg缓存/重复文件），支持后台续扫
 Author: 季伯腾
 Name: 清道夫
-
-Package: dev.px86.encore-lite
-Version: 0.6.10
-Architecture: iphoneos-arm64e
-Maintainer: px86 <68357832+px86-dev@users.noreply.github.com>
-Installed-Size: 84833
-Depends: firmware (>= 15.0), ellekit (>= 1.2), ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl
-Conflicts: dev.px86.encore-lite17
-Replaces: dev.px86.encore-lite17
-Filename: debs/Encore-lite.deb
-Size: 10635016
-MD5sum: d9aef11fea5495ecd077e20badd244a8
-SHA1: 11e9ba4c24cb03e95b8add49bccae0268a6b98ec
-SHA256: d78a7cb9a27ed40349045155b56d7c61d411b28d672dedfb0a1e9fff2770c5b7
-Section: Tweaks
-Description: Run App Store apps that need a newer iOS, up to iOS 27.
- Get an app from the App Store as usual. Encore Lite lets your iPhone install it,
- then adapts it on the phone so it opens. This takes a moment after each
- install or update, and opening the app before that says so. Not every app
- works.
-Author: px86
-Name: Encore-lite
 
 Package: dev.traurige.eneko
 Version: 1.4
@@ -890,6 +847,23 @@ Description: 阻止应用创建自己的相册
 Author: Netskao
 Icon: https://TrollStoreX.Github.io/sileodepiction/repo_pic/photo.png
 Name: 禁止自建相册
+
+Package: org.coolstar.sileo
+Version: 2.5.1+17
+Architecture: iphoneos-arm64e
+Maintainer: Amy While <me@anamy.gay>
+Depends: firmware (>= 15.0), coreutils (>= 8.30-1), dpkg (>= 1.19.4-1), apt (>= 1.8.2), libzstd1
+Filename: debs/Sileo+.deb
+Size: 3090520
+MD5sum: 7c18d5de3ca7755f12faa0501c52d4fb
+SHA1: ce8315e9ec9030fe1497caefbea726944d68b2e0
+SHA256: 122e6b534eb188e33363e9e0ddc8bd6675848c9a591d048ff006dbb501aae792
+Section: Packaging
+Description: A modern APT package manager frontend
+Author: Amy While <me@anamy.gay>
+Icon: https://getsileo.app/img/icon.png
+Name: Sileo+
+Sileodepiction: https://featuredpage.getsileo.app/depiction.json
 
 Package: org.coolstar.sileo
 Version: 2.5.1-16
