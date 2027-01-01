@@ -9,6 +9,6 @@ Description: 青鸢 · 个人 Sileo/APT 源
 Icon: https://6u678.github.io/deb/CydiaIcon.png
 
 Checksums-SHA256:
- 12b9a067114a64744b14d98fd4bf2322437f571bcda8cee5a797a76a941361ba 35753 Packages
- 6d4e88a7defa9c69070e4f337185f612fe46c91806284306dc14c297d600c7e4 14607 Packages.gz
- dd0df54a13a80b1619e503b441d0b6dd5519ed309f18c6332f6f65a104f84cc6 12769 Packages.bz2
+ 5eb4614959ca41fb125a26c9d73266949dd6daeea2534607ae9e075de2455bbc 37096 Packages
+ d57febad8afeff22206c11a66cf46ab3c7161eaa6d37bef433426b4a908eace8 15042 Packages.gz
+ 4ecb454a4a5f27ff0fe32b541f0e121eb9f82dc4c82d65e36aa16a78c47ee609 13115 Packages.bz2

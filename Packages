@@ -191,6 +191,32 @@ Author: Mao
 Name: 微信助手
 Sponsor: admin@25mao.com
 
+Package: com.25mao.wcplugins.rootlesss
+Version: 0.1-7
+Architecture: iphoneos-arm64e
+Maintainer: admin@25mao.com
+Depends: firmware (>= 5.0)
+Conflicts: com.25mao.wcplugins.rootless
+Replaces: com.25mao.wcplugins.rootless
+Provides: com.25mao.wcplugins.rootless
+Filename: debs/微信插件管理.deb
+Size: 15260
+MD5sum: f8bb911554bab9423ed922c02637604e
+SHA1: 2d05718a9f95d1d5d576c0ccd8eb7fee70aa53b1
+SHA256: c67f0f93248e624b9bc5f88da46fe5c09e1d4a1aae879b9275474c23cbb73672
+Section: 微信插件
+Priority: optional
+Description: 微信插件管理
+ * 收纳第三方微信插件
+ * 位于微信右下角“我”-“插件”
+ * 部分微信插件不支持收纳
+ * 最后更新日期 2026.09.01
+Author: Mao
+Icon: https://TrollStoreX.Github.io/sileodepiction/wcplugins/icon.png
+Name: 微信插件管理
+Sileodepiction: https://TrollStoreX.Github.io/sileodepiction/wcplugins/js.json
+Sponsor: admin@25mao.com
+
 Package: com.exile90.icleanerpros
 Version: 7.10.0
 Architecture: iphoneos-arm64e
@@ -566,6 +592,21 @@ Description: Fonts for SnowBoard
 Author: Spark
 Name: Snowboard Fonts Extension
 
+Package: com.tencent.themebox
+Version: 3.1.1
+Architecture: iphoneos-arm64e
+Maintainer: admin@25mao.com
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: debs/微信主题盒子.deb
+Size: 11270496
+MD5sum: 199686697f79a85f70c654db4b47f550
+SHA1: 52ae62359c2c0af80c461dcb944841f48ba075f8
+SHA256: 4434f8f81038ba933f5fedae5c94c60f1f20f1b0f994232c05380ee4932a7dda
+Section: 微信插件
+Author: Mao
+Name: 微信主题盒子
+Sponsor: admin@25mao.com
+
 Package: com.vita.yukis
 Version: 0.1-0
 Architecture: iphoneos-arm64e
@@ -587,7 +628,7 @@ Description: 抖音消息防撤回
  * 屏蔽输入状态
  * 无限看闪照
  * 好友交换作弊
- * 插件位于抖音设置�
+ * 插件位于抖音设置内
 Author: vita
 Icon: https://TrollStoreX.Github.io/sileodepiction/Yuki/icon.png
 Name: 抖音防撤回
