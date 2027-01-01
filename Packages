@@ -678,7 +678,7 @@ Description: 抖音消息防撤回
  * 屏蔽输入状态
  * 无限看闪照
  * 好友交换作弊
- * 插件位于抖音设置�
+ * 插件位于抖音设置内
 Author: vita
 Icon: https://TrollStoreX.Github.io/sileodepiction/Yuki/icon.png
 Name: 抖音防撤回
@@ -939,10 +939,10 @@ Architecture: iphoneos-arm64e
 Maintainer: Amy While <me@anamy.gay>
 Depends: firmware (>= 15.0), coreutils (>= 8.30-1), dpkg (>= 1.19.4-1), apt (>= 1.8.2), libzstd1
 Filename: debs/Sileo_2.5.1+18.deb
-Size: 3090416
-MD5sum: 8d689d4ab005f4495282b41b8df034c3
-SHA1: 4d6f060d1370c16f3d55a3b10161234149fe5480
-SHA256: fe7d2cdebfe2b70acda7dea3612eaa35bc7cf0af916ee7523b3779a86302d2de
+Size: 3090628
+MD5sum: 9ee8355a6ce8ebe17ab704dfa8011522
+SHA1: 9f392e63eea7da7eec1ebbc764a3a5f6aa2abb32
+SHA256: 399987d04f84725b96b21e02f50859080d11ddd63cdcac5a0705ae572f334ec0
 Section: Packaging
 Description: A modern APT package manager frontend
 Author: Amy While <me@anamy.gay>
