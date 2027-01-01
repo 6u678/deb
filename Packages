@@ -566,6 +566,33 @@ Description: Fonts for SnowBoard
 Author: Spark
 Name: Snowboard Fonts Extension
 
+Package: com.vita.yukis
+Version: 0.1-0
+Architecture: iphoneos-arm64e
+Maintainer: vita
+Installed-Size: 172
+Depends: firmware (>= 5.0), mobilesubstrate
+Conflicts: com.vita.yuki
+Filename: debs/抖音防撤回.deb
+Size: 131724
+MD5sum: 791b41f4d0a7e7ac74bdcfba466c3a87
+SHA1: d5330374d3ac9f76d22b4f54538aec2c34d182a4
+SHA256: 06101ae266f22e158902e49953c1b6394bf4374420b158f41dc21d77d010f82e
+Section: 抖音插件
+Priority: optional
+Description: 抖音消息防撤回
+ * 猜拳骰子作弊
+ * 语音转发
+ * 自定义语音秒数
+ * 屏蔽输入状态
+ * 无限看闪照
+ * 好友交换作弊
+ * 插件位于抖音设置内
+Author: vita
+Icon: https://TrollStoreX.Github.io/sileodepiction/Yuki/icon.png
+Name: 抖音防撤回
+Sileodepiction: https://TrollStoreX.Github.io/sileodepiction/Yuki/js.json
+
 Package: com.wxhbts.appsyncunified.roothide
 Version: 116.0
 Architecture: iphoneos-arm64e
