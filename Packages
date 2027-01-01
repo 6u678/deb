@@ -678,7 +678,7 @@ Description: 抖音消息防撤回
  * 屏蔽输入状态
  * 无限看闪照
  * 好友交换作弊
- * 插件位于抖音设置�
+ * 插件位于抖音设置内
 Author: vita
 Icon: https://TrollStoreX.Github.io/sileodepiction/Yuki/icon.png
 Name: 抖音防撤回
@@ -802,6 +802,22 @@ Section: Tweaks
 Description: 适用于红果短剧与红果漫剧，支持液态玻璃底栏、界面净化、广告控制、播放增强与视频保存。
 Author: Junhong
 Name: 红果净化
+
+Package: im.mjh.doleo.roothide
+Version: 1.0.4
+Architecture: iphoneos-arm64e
+Maintainer: Junhong
+Installed-Size: 1008
+Filename: debs/Deb下载.deb
+Size: 241568
+MD5sum: 89bef34efce027a460b3fa00b04fcb3a
+SHA1: 48602daddfcd2a58e856d0a7e85db89be2c75388
+SHA256: 9f45f92870db2c43308f8df51e91000e815b90758e12f2b1bafe0572504e92bb
+Section: Tweaks
+Description: Download and keep local DEB packages in Sileo.
+Author: Junhong
+Icon: file:///usr/share/doleo/icon.png
+Name: Deb下载
 
 Package: iya.banana.iphoneduoicon
 Version: 1.0.9~beta8
