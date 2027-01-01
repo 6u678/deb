@@ -545,20 +545,6 @@ Tag: role::developer
 Author: roothide
 Name: Patchloader
 
-Package: com.sbcpu.floating
-Version: 999
-Architecture: iphoneos-arm64e
-Installed-Size: 3444
-Depends: mobilesubstrate, preferenceloader
-Filename: debs/CPU+修改版-999.deb
-Size: 816870
-MD5sum: c0920b8b8c10ddccb3564eb2d5b88bf7
-SHA1: aeb642962c4bb6431c9f9cb99846598fd2b73467
-SHA256: d1eeb29faab70f3c245bc29633e5cc672ab6097e37551f04205a703711fb1d76
-Section: Tweaks
-Description: CPU+：CPU、帧率、电池和系统状态浮窗；长按查看详细数据，支持充电管理、插件注入规则扫描与功能分类。保留系统与硬件热安全保护。（修复浮窗文字横屏不跟随，修复温控一些 bug，新增灵动岛保护开关，原双击浮窗打开设置改为双击浮窗锁定浮窗位置）
-Name: CPU+修改版-999
-
 Package: com.spark.libsparkapplist
 Version: 1.1.0~rootless
 Architecture: iphoneos-arm64
@@ -649,7 +635,7 @@ Description: 抖音消息防撤回
  * 屏蔽输入状态
  * 无限看闪照
  * 好友交换作弊
- * 插件位于抖音设置�
+ * 插件位于抖音设置内
 Author: vita
 Icon: https://TrollStoreX.Github.io/sileodepiction/Yuki/icon.png
 Name: 抖音防撤回
