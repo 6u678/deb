@@ -1,0 +1,983 @@
+Package: 82flex.net.touchvis
+Version: 2.5
+Architecture: iphoneos-arm64
+Maintainer: 82flex
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Filename: debs/触摸轨迹.deb
+Size: 229904
+MD5sum: b34a5ef782f9b1ae41324f0d525c5398
+SHA1: 16afeae3d300a541a844ca3a85dbe8a67d80cbea
+SHA256: baf78a010105b40610d53a811e16f5fb79bb3eaafe8e13bddf0fab1d2e4f3aac
+Section: 你的iPhone不止于此
+Description: Displays your touch interactions!显示触摸屏幕的轨迹，并附带拖尾效果
+Author: 来一杯82年的拉菲
+Icon: https://repo.cypwn.xyz/packages/TouchVis- Rootless/icon.png
+Name: 触摸轨迹
+
+Package: byg.iosios.net.april
+Version: 3.1
+Architecture: iphoneos-arm64
+Maintainer: 搬运工
+Installed-Size: 832
+Depends: mobilesubstrate, preferenceloader, com.mrgcgamer.libgcuniversal
+Conflicts: com.midnightchips.bettersettings, me.luki.april, com.hk.april, com.qms.april
+Filename: debs/april设置美化.deb
+Size: 392952
+MD5sum: b57797d5884e89a18cd56eb51dd0f8fd
+SHA1: 9ea07026b44ea6c7093ebc16c9dbe8fec499a404
+SHA256: 90b659def2b555dc7fd9cdc25c47932b7cd18d0cc55ea1a460b39f881fc17b7d
+Section: 杂七杂八
+Description: 可以设定设置App的背景图/模糊等，让设置App变得更好看。喜欢美化的朋友们可以下载试试！
+Author: Luki
+Icon: https://chinesebuilding.club/pic/cydia.png
+Name: april设置美化
+Sponsor: 搬运工
+
+Package: byg.iosios.net.audiomix
+Version: 0.0.10
+Architecture: iphoneos-arm64
+Maintainer: 搬运工
+Installed-Size: 15488
+Depends: mobilesubstrate, preferenceloader, com.spark.libsparkapplist
+Filename: debs/同时播放.deb
+Size: 33396
+MD5sum: b09c8b72c4513cbf35144320a58677d8
+SHA1: 664982fadf36ec44610637174869e1e9380abc0f
+SHA256: c6e655ec5a92d0eb9b939163e508dc275231b28d1ac0ab9ed5e21f49bb842ac3
+Section: 杂七杂八
+Description: Tweak to play two or more audio sources simultaneously. Doesn't work well with all apps! Sometimes the first audio still gets paused, so you will have to start it again.调整以同时播放两个或多个音频源。不适用于所有应用程序！有时第一个音频仍然会暂停，所以你必须重新启动它。源主测试，不是什么软件都有用，不用反馈！
+Author: KingPuffdaddi
+Icon: https://chinesebuilding.club/pic/cydia.png
+Name: 同时播放
+Sponsor: 搬运工
+
+Package: byg.iosios.net.classickeyboardxs-rootless
+Version: 1.1-9
+Architecture: iphoneos-arm64
+Maintainer: 搬运工
+Installed-Size: 1044
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Filename: debs/键盘高度调整.deb
+Size: 275520
+MD5sum: 36392616b7b6a8dd3752822ed8e14839
+SHA1: 9651372ebe53229be5506783645c50d75e11e0d7
+SHA256: 9d94ec9f7495b40361a743791fa90b48170e4d627d5ad676fd99db3b8fd30579
+Section: 系统增强
+Description: 自定义X键盘底部高度，地球底部高度等，非常不错的一个插件，键盘低了，用起来很舒服，搬运工源，永久免费，大家多多推荐！
+Author: Netskao
+Icon: https://chinesebuilding.club/pic/cydia.png
+Name: 键盘高度调整
+Sponsor: 搬运工
+
+Package: byg.iosios.net.gaodehook
+Version: 1.0.4
+Architecture: iphoneos-arm64
+Maintainer: 搬运工
+Installed-Size: 900
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: debs/高德地图优化.deb
+Size: 357940
+MD5sum: 2dec40d70a3944d078b396ac5ee04e41
+SHA1: 2d3fed8928a439c08a8c62947cb743ab04148873
+SHA256: 97956fbe6a1ed2fb289678eea2eb0ca72ab8273c02e5b66ce210b425bcaf238e
+Section: 软件破解
+Description: 自用 功能默认开启 | 去除启动广告 首页一些无用的悬浮 移除底部消息-打车 | 移除扫一扫按钮 | 如果需要某功能 可以长按底栏1秒出菜单自行关闭。
+Author: x✨
+Icon: https://chinesebuilding.club/pic/cydia.png
+Name: 高德地图优化
+Sponsor: 搬运工
+
+Package: byg.iosios.net.insulation
+Version: 0.1.36
+Architecture: iphoneos-arm64e
+Maintainer: 搬运工
+Installed-Size: 628
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: firmware (>= 15.0)
+Filename: debs/insulation_Cpu管理0.1.36原版.deb
+Size: 65764
+MD5sum: dfcd9a16221a5307130c96490d40fd77
+SHA1: 83a0ba0cc5780c38a1c719489fbd1ad3580264c4
+SHA256: 169f6174d55f59b355413a99cf08aa17b147e29301c54297555ad28d3b21ea59
+Section: 系统增强
+Description: 解除温控，一切从简即可。感谢作者开发，搬运工源水友LF分享！
+Author: be-huge
+Icon: https://chinesebuilding.club/pic/cydia.png
+Name: insulation_Cpu管理0.1.36原版
+Sponsor: 搬运工
+
+Package: byg.iosios.net.lynxtwo
+Version: 2.5.4
+Architecture: iphoneos-arm64
+Maintainer: 搬运工
+Installed-Size: 2952
+Depends: mobilesubstrate, firmware (>= 14.0), preferenceloader, ws.hbang.common
+Filename: debs/Lynx2.deb
+Size: 697916
+MD5sum: de05033aced95e98c094f83d346047d7
+SHA1: bf619724b594bcb12738278c94e2e10d7411bd7a
+SHA256: 432e21acaeedc960829aaa264a62754b5e718d9234ff987800e07818e46cb999
+Section: 系统增强
+Description: Ultimate iDevice Customization for iOS 15+多功能系统调整，原价1.99刀！有能力的可以支持作者！插件功能非常的多，改时间格式，改状态栏，显示网速、carplay、改桌面图标等等，人称国外版电话助手！功能非常的多，强烈推荐使用！
+Author: MTAC
+Icon: https://chinesebuilding.club/pic/cydia.png
+Name: Lynx2
+Sponsor: 搬运工
+
+Package: byg.iosios.net.removewidgetbg
+Version: 1.7
+Architecture: iphoneos-arm64
+Maintainer: 搬运工
+Installed-Size: 436
+Depends: firmware (>= 15.0), mobilesubstrate, com.opa334.altlist
+Filename: debs/移除小组件背景.deb
+Size: 29876
+MD5sum: 4fda3ac3f35f010cfd006d0af7adeedf
+SHA1: 6a50f5d0cd901aa1f3a479e7052cc89f6826dd6b
+SHA256: e2c7c0759ac5405de7d4ecc1774e9921a1853ac6749ecd3178c4992db9d3baa0
+Section: 杂七杂八
+Description: 已适配系统自带小组件和 Top Widgets⁺ 小组件，移除小组件背景，让桌面更干净。一款很不错的小插件，喜欢折腾的用户可以下载试试！
+Author: Lessica
+Icon: https://chinesebuilding.club/pic/cydia.png
+Name: 移除小组件背景
+Sponsor: 搬运工
+
+Package: ch.xxtou.hudapp.jb
+Version: 2.0-13
+Architecture: iphoneos-arm64e
+Maintainer: Lessica <82flex@gmail.com>
+Installed-Size: 640
+Depends: firmware (>= 14.0)
+Filename: debs/悬浮网速.deb
+Size: 163420
+MD5sum: a41137a8d5135568a711e1fcb3f0cb6c
+SHA1: f9a419f319b26fc8145a6676bd0573be46e5a348
+SHA256: baf384c35e5495658baa9a77b3c8b2f012ee5f617961534a80de0a1be082b7ac
+Section: Tweaks
+Description: Troll your speed, but jailbroken.
+Author: Lessica <82flex@gmail.com>
+Name: 悬浮网速
+
+Package: cn.zqbb.fix120hz
+Version: 3.3.3-13
+Architecture: iphoneos-arm64e
+Maintainer: zqbb
+Installed-Size: 5980
+Depends: mobilesubstrate (>= 0.9.5000) , firmware (>= 15.0), preferenceloader, com.opa334.altlist
+Conflicts: cn.zqbb.fix120hz15, com.zqbb.fix120hz, com.zqbb.dynamic120hz
+Filename: debs/Hello120hz.deb
+Size: 1730086
+MD5sum: 26151d56dceeaef5ec42f4e1e4973399
+SHA1: 15bd8a046ad1e9e4e059b180459159b7c4c5c97f
+SHA256: eed97630e540786e709937500a040abc36de5b678ebdab8ea9b8453168f3e45c
+Section: zqbb Tweaks
+Description:
+ - Unlock dynamic refresh rate from 80hz to 120hz
+ - .
+ - 解锁动态刷新率80hz到120hz.
+Author: zqbb
+Icon: https://rootless.002599.xyz/web/icon/cn.zqbb.fix120hz
+Name: Hello120hz
+Sileodepiction: https://rootless.002599.xyz/web/cn.zqbb.fix120hz
+
+Package: com.0xkuj.nopastealerts16
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Maintainer: 0xkuj
+Installed-Size: 168
+Depends: firmware (>= 16.0)
+Filename: debs/nopastealerts16.deb
+Size: 3994
+MD5sum: db21a12a9aff3a2a460baf22cde62565
+SHA1: 4704d347b6aa3d0c528344b03bc073a4d796427a
+SHA256: ccee896b1d7133c407a571e6099d4f9d612a5b423f76d6bcb80c74d9e5231f75
+Section: Tweaks
+Description: Remove the annoying paste confirmation added on iOS 16
+Author: 0xkuj
+Name: nopastealerts16
+
+Package: com.25mao.miyou.rootless
+Version: 3.9-5
+Architecture: iphoneos-arm64
+Maintainer: admin@25mao.com
+Depends: firmware (>= 5.0)
+Filename: debs/微信助手.deb
+Size: 5109548
+MD5sum: d7f97fe4ae6884c723add9eb2330d5c9
+SHA1: fa9b30483fadf2b2a1f0e5e91d147b980438960f
+SHA256: 1fc9622012038302d4401f25ece79fed7b399956935f36f1c617efef7bf12c9b
+Section: Rootless
+Priority: optional
+Description: 微信助手-Rootless版
+Author: Mao
+Name: 微信助手
+Sponsor: admin@25mao.com
+
+Package: com.25mao.wcplugins.rootlesss
+Version: 0.1-7
+Architecture: iphoneos-arm64e
+Maintainer: admin@25mao.com
+Depends: firmware (>= 5.0)
+Conflicts: com.25mao.wcplugins.rootless
+Replaces: com.25mao.wcplugins.rootless
+Provides: com.25mao.wcplugins.rootless
+Filename: debs/微信插件管理.deb
+Size: 15260
+MD5sum: f8bb911554bab9423ed922c02637604e
+SHA1: 2d05718a9f95d1d5d576c0ccd8eb7fee70aa53b1
+SHA256: c67f0f93248e624b9bc5f88da46fe5c09e1d4a1aae879b9275474c23cbb73672
+Section: 微信插件
+Priority: optional
+Description: 微信插件管理
+ * 收纳第三方微信插件
+ * 位于微信右下角“我”-“插件”
+ * 部分微信插件不支持收纳
+ * 最后更新日期 2026.09.01
+Author: Mao
+Icon: https://TrollStoreX.Github.io/sileodepiction/wcplugins/icon.png
+Name: 微信插件管理
+Sileodepiction: https://TrollStoreX.Github.io/sileodepiction/wcplugins/js.json
+Sponsor: admin@25mao.com
+
+Package: com.exile90.icleanerpros
+Version: 7.10.0
+Architecture: iphoneos-arm64e
+Maintainer: Ivano Bilenchi
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: firmware (>= 4.0), findutils, apt | apt7
+Conflicts: com.exile90.icleanerpro, org.altervista.exilecom.icleaner
+Filename: debs/ICleanerpros.deb
+Size: 2493324
+MD5sum: 88d09886db54aec8b3aa59ddcef1bd06
+SHA1: ad7fd0aed46b7427351a7abd3cd9bba7f3c4de46
+SHA256: b494302ec57388e154e609b84851c00f434e146c0595592f584a587cfc396d9c
+Section: Bootstrap
+Description: iCleaner Pro
+ * 垃圾清理工具，启动项管理等
+ * The first real iOS system cleanup and management utility
+Author: Ivano Bilenchi
+Icon: https://TrollStoreX.Github.io/sileodepiction/iCleanerPro/icon.png
+Name: ICleanerpros
+Sileodepiction: https://TrollStoreX.Github.io/sileodepiction/iCleanerPro/js.json
+
+Package: com.huami.dyyy.vita
+Version: 2.3-0
+Architecture: iphoneos-arm64e
+Maintainer: vita
+Installed-Size: 2184
+Depends: firmware (>= 5.0), mobilesubstrate
+Conflicts: com.huami.dyyy, com.huami.dyyys
+Filename: debs/抖音DYYY.deb
+Size: 651172
+MD5sum: 1cbe9cca251138e772000f9c2f04de9a
+SHA1: 3fdbe2bbc5b82038b5e90bf3abcd8cfbea3792d6
+SHA256: 50d130dbc5270339c0b73012585111d225c98695b14f43aec0c3c661396ca5f1
+Section: 抖音插件
+Priority: optional
+Description: 基于 DYYY 的抖音插件
+ * 用于调整抖音 UI 的插件
+ * 仅在抖音 36.5.0 版本中测试
+ * 仅供学习交流，禁止用于商业用途
+ * 通过“双指长按”或“抖音设置”进入插件
+Author: huami & vita
+Icon: https://TrollStoreX.Github.io/sileodepiction/DYYYVita/icon.png
+Name: 抖音DYYY
+Sileodepiction: https://TrollStoreX.Github.io/sileodepiction/DYYYVita/js.json
+
+Package: com.huayuarc.insulation
+Version: 1.2.0
+Architecture: iphoneos-arm64e
+Maintainer: doimty
+Installed-Size: 2116
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Replaces: com.huayuarc.insulation
+Filename: debs/Insulation_1.2.0.deb
+Size: 167164
+MD5sum: d363922bb8fc7561ac3d454b46d28d87
+SHA1: 4592ff4befa9bb2d4c0d2f25b7b2a660098bb93c
+SHA256: 568b73cde7dc3c7eca7c0d4527ca82e1172549f36186cbe9e959e63e54505c01
+Section: Tweaks
+Description: 解除温控，一切从简即可。支持命令行切换模式：ins off（原生温控）/ ins low（低功耗）/ ins max（全性能）/ ins status（查看当前模式）。包含设备朝下自动锁屏、隐藏电池维修提示、SmartBatteryAPI 智能停充、性能优先（CLPC 配置档 + 不限频预算），以及 Battman 硬件信息页。
+Author: be-huge & doimty
+Icon: https://huayuarc.github.io/icon/Insulation.png
+Name: Insulation_1.2.0
+
+Package: com.huayuarc.insulation
+Version: 1.3.1
+Architecture: iphoneos-arm64e
+Maintainer: doimty
+Installed-Size: 2784
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Replaces: com.huayuarc.insulation
+Filename: debs/Insulation.deb
+Size: 319412
+MD5sum: 518556e5607451fef18f51f1f801aa5f
+SHA1: a4d72b1d67ebbef3ea30c17375c21456cb370caa
+SHA256: 1245fb6c0f8ba471181d614d8ce0f64faeb71adf56be6d0c5b3f1382eb628764
+Section: Tweaks
+Description: 解除温控，一切从简即可。支持命令行切换模式：ins off（原生温控）/ ins low（低功耗）/ ins max（全性能）/ ins status（查看当前模式）。包含设备朝下自动锁屏、隐藏电池维修提示、SmartBatteryAPI 智能停充、防止温控降频（守护持续应用 CLPC 不限频预算，临界高温自动让路），以及 Battman 硬件信息页和 Hello 120Hz 帧率覆盖。
+Author: be-huge & doimty
+Icon: https://huayuarc.github.io/icon/Insulation.png
+Name: Insulation
+
+Package: com.iosdump.appdatas
+Version: 2.7.1
+Architecture: iphoneos-arm64e
+Maintainer: iosdump
+Installed-Size: 3772
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Conflicts: com.netskao.appdata, byg.iosios.net.appdata-rootless, com.dao.appdata, com.netskao.appdatas, com.iosdump.appdata
+Filename: debs/Appdata-iosdump.deb
+Size: 3947192
+MD5sum: f425f0c27ce3c6a7593e2a81eb1debff
+SHA1: 1a591080fd4615a6c6608ae523b026751c47999a
+SHA256: 68bf14d1a2786a7deae7ddeb23586e3b53effed9ef51fdedc38639de18be1803
+Section: Tweaks
+Description: 桌面图标增强插件
+ * 由 iosdump 汉化修改
+ * 桌面图标向上滑动或长按激活
+ * View & Manage Applications Data from your Home Screen
+Author: iosdump
+Icon: https://TrollStoreX.Github.io/sileodepiction/Appdata/icon.png
+Name: Appdata-iosdump
+Sileodepiction: https://TrollStoreX.Github.io/sileodepiction/Appdata/iosdump.json
+
+Package: com.iosrxwy.qingtu
+Version: 0.1-1
+Architecture: iphoneos-arm64
+Depends: firmware (>= 5.0), mobilesubstrate
+Filename: debs/5.02版轻图0.11-.deb
+Size: 149058
+MD5sum: c55fff6cc72b2012e180996f07940f4f
+SHA1: 43412e6dea679445d2f158ffdf692e22238b63ed
+SHA256: dc79280e525c69747ddccbe04ebaa6728666f487cece7877eae38932d509becf
+Section: System
+Priority: optional
+Author: 君临
+Name: 5.02版轻图0.11-
+
+Package: com.jibo.monitor
+Version: 1.2.3
+Architecture: iphoneos-arm64e
+Maintainer: 季伯
+Depends: firmware (>= 15.0)
+Filename: debs/监控助手.deb
+Size: 239616
+MD5sum: 534239c49244ba6805bd8e287902a666
+SHA1: e892fb3d2e0e0446eb6a430819d037c99613c571
+SHA256: d720ce4c558b027a8b9b12d8f3394210b5b6437d35a026241703f1db50280e7a
+Section: Applications
+Description: 逐应用 / 逐插件查看发热、内存、存储、耗电、流量与运行状态
+ 1.2.3 移除越狱环境显示（概览胶囊与系统信息），只留机型与 iOS 版本；
+ 1.2.2 越狱环境改多探针识别；
+ 1.2.1 首屏秒开：进页立刻采集+上次数据预渲染；越狱类型中文化（无根/隐根）、未收录机型兜底、更多页并入系统信息；
+ 1.2.0 全界面液态玻璃：应用/插件/体检/保护/系统五页统一磨砂卡片、标题胶囊、玻璃段控；
+ 1.0.8 体检页视觉重排：等级改胶囊标签、图标按进程取色、扫描进度不再残留；
+ 1.0.7 体检页标出每个系统进程的作用与能否清理，系统常驻不再判「严重」；
+ 1.0.6 修掉概览/应用页指标卡数值与说明文字重叠；
+ 1.0.5 起全部采集与进程结束操作移出主线程，修掉界面卡死；
+ 概览页给出整机内存、存储、热度、电池与实时负载；
+ 应用页按真实图标列出每个进程的 CPU、内存、流量、存储、发热与耗电指数，
+ 可切换排序维度；插件页列出全部已安装插件及其体积、版本与图标；
+ 系统页给出内存明细、磁盘、电池健康与热压力等级，并支持一键扫描、
+ 异常检测、结束进程与进程保护。
+Author: 季伯
+Name: 监控助手
+
+Package: com.minis.rainbowkeyboard
+Version: 1.2.60
+Architecture: iphoneos-arm64e
+Maintainer: MoWang
+Installed-Size: 1044
+Depends: mobilesubstrate, preferenceloader
+Filename: debs/彩虹键盘.deb
+Size: 735062
+MD5sum: dd64128eaefe0c88b925304edbf54bdf
+SHA1: b2e1bb71f29fc9490a3daae13649d6207c6d877f
+SHA256: 59114c3693e26ad9c491639b93088ea11b23600f12e9429995f780861669ad68
+Section: Tweaks
+Description: 修复表情渐变 bug
+Author: MoWang
+Name: 彩虹键盘
+
+Package: com.mrgcgamer.libgcuniversals
+Version: 1.7.0
+Architecture: iphoneos-arm64e
+Maintainer: MrGcGamer
+Installed-Size: 380
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: firmware (>= 14.0) | ws.hbang.alderis, firmware (>= 12.0)
+Conflicts: com.mrgcgamer.libgcuniversal
+Provides: com.mrgcgamer.libgcimagepicker, com.mrgcgamer.libgccolorpicker, com.mrgcgamer.libgcuniversal
+Filename: debs/libgcuniversals.deb
+Size: 55656
+MD5sum: be29fb5c3efa26c04206750cca8ae4e9
+SHA1: ed06b482de481dc5edaf8544443dba2f71c9ae38
+SHA256: 848f76874307aea47fc7b9fd6325126cb19c8fd9e0d3b985375741bd675d9502
+Section: 依赖
+Description: 越狱依赖 RootHide 版本
+ * 为方便 RootHide 安装上传，并非挟持依赖
+Tag: role::developer
+Author: MrGcGamer
+Icon: https://TrollStoreX.Github.io/sileodepiction/repo_pic/LibGcUniversal.png
+Name: libgcuniversals
+
+Package: com.nan.deb
+Version: 0.3.0
+Architecture: iphoneos-arm64e
+Maintainer: zhaonan
+Depends: coreutils, sed, findutils
+Filename: debs/deb解析.deb
+Size: 4260
+MD5sum: 01da4bd69920757d94adaf2fcfebc8ee
+SHA1: b398d75478a7ef64d2c1ed6e18a3b8d9de649175
+SHA256: a4ab792400b7a63c6193eae143b2e51f9a81c420bdc617cbbcf7bcb8319120e9
+Section: Terminal_Support
+Description: deb 工具，普通解压，普通打包，批量解压，批量打包，提取已安装软件包，deb 信息查看
+Author: zhaonan
+Icon: https://invalidunit.github.io/sileodepiction/default/image_terminal.png
+Name: deb解析
+Sileodepiction: https://invalidunit.github.io/sileodepiction/com.nan.deb/js.json
+
+Package: com.nathan.internalstoragesettingss
+Version: 1.0
+Architecture: iphoneos-arm64e
+Maintainer: Nathan Senter
+Installed-Size: 136
+Pre-Depends: rootless-compat(>= 0.9)
+Filename: debs/显示存储.deb
+Size: 5692
+MD5sum: 4c474e7212efcc5e9b13fd6ff0897700
+SHA1: 3b544895f12991771a60deb34b28a565b1bc2b7c
+SHA256: 0510ceab79476ba6375492021a586483e13e9a3dc7489a90b075206e084f5778
+Section: Tweaks
+Description: 显示存储“系统数据”详情 Tweak to enable the hidden storage settings
+Author: Nathan Senter
+Icon: https://TrollStoreX.Github.io/sileodepiction/InternalStorageSettings/icon.png
+Name: 显示存储
+Sileodepiction: https://TrollStoreX.Github.io/sileodepiction/InternalStorageSettings/js.json
+
+Package: com.opa334.altlist
+Version: 1.0.11
+Architecture: iphoneos-arm64e
+Maintainer: opa334
+Installed-Size: 340
+Depends: firmware (>=7.0)
+Filename: debs/Altlist.deb
+Size: 27902
+MD5sum: f1cfdb97679bc2b30b2918220ee9351f
+SHA1: 9eef53971a1a30e13cfc2adf3a18b655dd2d9eb2
+SHA256: 7d145977d3fbcd5030564dc429e18f7456c29f92020c36f32e61d4a82418f737
+Section: System
+Description: A modern AppList alternative
+Tag: role::developer
+Author: opa334
+Depiction: https://moreinfo.thebigboss.org/moreinfo/depiction.php?file=altlistDp
+Name: Altlist
+
+Package: com.opa334.ccsupport
+Version: 1.3.13-2-15+debug
+Architecture: iphoneos-arm64e
+Maintainer: opa334
+Installed-Size: 716
+Depends: mobilesubstrate, firmware (>=11.0)
+Conflicts: com.ioscreatix.silo
+Replaces: com.ioscreatix.silo
+Provides: com.ioscreatix.silo
+Filename: debs/ccsupport.deb
+Size: 78138
+MD5sum: c08c9a3794e51d9d6ec64434f812b2ce
+SHA1: 5be2c804015f0c45ec4661e1e833165972b4b312
+SHA256: 51ff0060cb88235b1e098b8c5a550ed6280313ed29b42d5d4c809109b0e498bc
+Section: Tweaks
+Description: Support tweak for CC modules!
+Author: opa334
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=ccsupportDp
+Name: ccsupport
+
+Package: com.promotion.120hz
+Version: 1.0.0-76+debug
+Architecture: iphoneos-arm64e
+Maintainer: 小白
+Installed-Size: 180
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate
+Conflicts: com.promotion120
+Filename: debs/Promotion.120hz.deb
+Size: 16560
+MD5sum: 434085ca58cc7f7f048ce783ef4e8890
+SHA1: 914d7c5f48d458503436060a03a7264c9d9826f3
+SHA256: 02fbed0bf9a1dfa3eaf34060564c0768e0cba84b0a7c045804d34a0161619599
+Section: 120hz
+Description: 强制全局 120Hz ProMotion 刷新率，解除系统 80Hz 限制
+ * 支持 Rootless、RootHide 越狱
+ * 支持 NathanLR、BootStrap 半越狱
+ * 支持 iPhone 13 Pro 及以上 ProMotion 设备
+Tag: supports::roothide
+Author: 无尽伤痛都锁进黑夜
+Icon: https://TrollStoreX.Github.io/sileodepiction/120hz/icon.png
+Name: Promotion.120hz
+Sileodepiction: https://TrollStoreX.Github.io/sileodepiction/120hz/js.json
+
+Package: com.qingyuan.applogcatcher
+Version: 1.1.11
+Architecture: iphoneos-arm64e
+Installed-Size: 120
+Conflicts: com.doubao.applogcatcher
+Replaces: com.doubao.applogcatcher
+Filename: debs/日志抓取.deb
+Size: 43432
+MD5sum: 9868b9d350c3b6ae252f876b6becb3f2
+SHA1: 1d4079bf67695df3ef24702c71e339867ffd72d8
+SHA256: 6a5d489167781bfc85b339258d5d3c91aaf4d1b394823ddc640f002a5f1190c3
+Section: 青鸢
+Description: 桌面上直接查看 iPhone 的 App 崩溃报告（.ips）与内核 panic 记录，可点开看原文、一键汇总复制到剪贴板；清空时连系统原始文件一起删除，真正释放空间。不需要重启、不依赖后台。
+Name: 日志抓取
+
+Package: com.qingyuan.residuecleaner
+Version: 1.0.9
+Architecture: iphoneos-arm64e
+Filename: debs/残留清理.deb
+Size: 30312
+MD5sum: ba33437b6de5f6442f45ca25ccf812d4
+SHA1: de4e31dc058717abf2992100ff0362b68382d1b4
+SHA256: 0aca5aef5354a783f15be2a4fe8beb5c0ddc494874c2f964b82fa139870db38e
+Section: 青鸢
+Description: 扫描越狱插件卸载后遗留的 dylib、设置面板、守护进程等残留，对照 dpkg 已安装清单逐项列出，确认后清除；正在使用的插件、系统应用与系统库自动保留，root 守护执行删除。
+Name: 残留清理
+
+Package: com.qinyuan.memdisplay
+Version: 1.0.22
+Architecture: iphoneos-arm64
+Installed-Size: 500
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Replaces: com.pipboy.tweak
+Filename: debs/内存显示.deb
+Size: 67588
+MD5sum: 309a85c6ea39ff3b3894c69da386f822
+SHA1: 77fab307f01778c59a48f69c231f254c33baf133
+SHA256: 2707c84fdd77c9948467d133d102c9592cf901e961653b931ca8254fc2aa59aa
+Section: 青鸢
+Description: 自娱自乐插件 - 关闭所有后台、内存/存储显示、白名单锁定、双击锁屏、显示网速等
+Icon: https://6u678.github.io/deb/icons/memdisplay.png
+Name: 内存显示
+
+Package: com.roothide.lockdowns
+Version: 1.0.3
+Architecture: iphoneos-arm64e
+Maintainer: roothide
+Installed-Size: 136
+Depends: mobilesubstrate (>= 0.9.5000)
+Conflicts: com.roothide.lockdown
+Filename: debs/Lockdowns.deb
+Size: 5376
+MD5sum: 7b20d3afab1c6e99e319063601c2d119
+SHA1: 9ac15b2ad09f0be1aaa269f236eeb1101cf7bf06
+SHA256: 3bd54c0ee5c82f1f7f56df1d43d15061c46d919ff312fd3b317b3dedf119031a
+Section: DarkSword
+Description: 该插件可有效防护 DarkSword / Coruna 攻击，保障设备安全
+ * 同时支持 BootStrap 半越狱，BootStrap 需要手动对 Safari 开启注入
+ * JSC security hardening for WebContent process. Configures JavaScriptCore options to eliminate exploit primitives (addrof/fakeobj, JIT type confusion, GC UAF). Three security levels: balanced, strict, maximum.
+Author: roothide
+Icon: https://TrollStoreX.Github.io/sileodepiction/Lockdown/icon.png
+Name: Lockdowns
+Sileodepiction: https://TrollStoreX.Github.io/sileodepiction/Lockdown/js.json
+
+Package: com.roothide.patchloader
+Version: 0.0.8
+Architecture: iphoneos-arm64e
+Maintainer: roothide
+Installed-Size: 132
+Filename: debs/Patchloader.deb
+Size: 3930
+MD5sum: 50811beb07159320a3606de37b4604dc
+SHA1: a5e692536cf006f32a80be98131c546047405643
+SHA256: ed3d0c2e72865e70166752d8508006a9a32b4d76407fb838a2c485d5e6613d3a
+Section: System
+Description: RootHide Dynamic Patches Loader
+Tag: role::developer
+Author: roothide
+Name: Patchloader
+
+Package: com.spark.libsparkapplist
+Version: 1.1.0~rootless
+Architecture: iphoneos-arm64
+Maintainer: Spark
+Installed-Size: 408
+Filename: debs/libsparkapplist.deb
+Size: 24834
+MD5sum: 0b8283166fd138011c971c9e466002c4
+SHA1: 986f8a4c07c63d9685b7fc61644dda220566438c
+SHA256: 3c99db2ec79f728826536bd55d2902c03c46ac995909c02b80c2fd5e9e8e812e
+Section: System
+Description: AppList alternative
+Tag: role::developer
+Author: Spark
+Name: libsparkapplist
+
+Package: com.spark.snowboard
+Version: 1.5.37-Beta4-rootless
+Architecture: iphoneos-arm64
+Maintainer: Spark
+Installed-Size: 3268
+Depends: mobilesubstrate, preferenceloader
+Conflicts: anemoneteam.anemone, com.anemonetheming.anemone, winterboard
+Replaces: anemoneteam.anemone, com.anemonetheming.anemone, winterboard
+Provides: anemoneteam.anemone, com.anemonetheming.anemone, winterboard
+Filename: debs/Snowboard.deb
+Size: 1128570
+MD5sum: a7239a85eee273dc2f297878702a97b8
+SHA1: 1b3e80eb10ea03f6ed54f23262789ef37aa02656
+SHA256: 21c4686ced56eede121bc91efcaae27dc2c553857b565351361cd1ae772929d0
+Section: Tweaks
+Description: Snowboard theming engine
+Author: Spark & Dennis D. Bednarz
+Name: Snowboard
+
+Package: com.spark.snowboard.fonts
+Version: 1.1.0~Beta4-rootless
+Architecture: iphoneos-arm64
+Maintainer: Spark
+Installed-Size: 392
+Depends: mobilesubstrate, com.spark.snowboard (>= 1.2.100)
+Conflicts: com.ipr.bytafont, com.bytafont.bytafont3
+Replaces: com.ipr.bytafont, com.bytafont.bytafont3
+Provides: com.ipr.bytafont, com.bytafont.bytafont3
+Filename: debs/Snowboard Fonts Extension.deb
+Size: 20312
+MD5sum: 4ffba8f73f3315a2a483b452b520d129
+SHA1: ac12c858be9fa5153836431f7371f34d78d30394
+SHA256: adb486617e2ce7d70bb989ac8450173e7d074433ea482f7c648bcfe9227d2a30
+Section: SnowBoard Extensions
+Description: Fonts for SnowBoard
+Author: Spark
+Name: Snowboard Fonts Extension
+
+Package: com.tencent.themebox
+Version: 3.1.1
+Architecture: iphoneos-arm64e
+Maintainer: admin@25mao.com
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: debs/微信主题盒子.deb
+Size: 11270496
+MD5sum: 199686697f79a85f70c654db4b47f550
+SHA1: 52ae62359c2c0af80c461dcb944841f48ba075f8
+SHA256: 4434f8f81038ba933f5fedae5c94c60f1f20f1b0f994232c05380ee4932a7dda
+Section: 微信插件
+Author: Mao
+Name: 微信主题盒子
+Sponsor: admin@25mao.com
+
+Package: com.vita.yukis
+Version: 0.1-0
+Architecture: iphoneos-arm64e
+Maintainer: vita
+Installed-Size: 172
+Depends: firmware (>= 5.0), mobilesubstrate
+Conflicts: com.vita.yuki
+Filename: debs/抖音防撤回.deb
+Size: 131724
+MD5sum: 791b41f4d0a7e7ac74bdcfba466c3a87
+SHA1: d5330374d3ac9f76d22b4f54538aec2c34d182a4
+SHA256: 06101ae266f22e158902e49953c1b6394bf4374420b158f41dc21d77d010f82e
+Section: 抖音插件
+Priority: optional
+Description: 抖音消息防撤回
+ * 猜拳骰子作弊
+ * 语音转发
+ * 自定义语音秒数
+ * 屏蔽输入状态
+ * 无限看闪照
+ * 好友交换作弊
+ * 插件位于抖音设置�
+Author: vita
+Icon: https://TrollStoreX.Github.io/sileodepiction/Yuki/icon.png
+Name: 抖音防撤回
+Sileodepiction: https://TrollStoreX.Github.io/sileodepiction/Yuki/js.json
+
+Package: com.wxhbts.carbridge13-rootless
+Version: 2.0.14
+Architecture: iphoneos-arm64
+Maintainer: leftyfl1p
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 13.0), preferenceloader, com.opa334.altlist (>= 1.0.10)
+Conflicts: com.leftyfl1p.carplay, com.eason.carplay, com.eason.carplay.ios11, com.cortex.carplayenable, xyz.cypwn.carbridge13, com.leftyfl1p.carbridge13
+Filename: debs/CarPlay互联.deb
+Size: 434932
+MD5sum: 80db492c23126953128fcc4aa615b033
+SHA1: 1501a2bb64c28bdcdff975a724057d37a6aa937c
+SHA256: 7d39ed5f218995f09fd05b2dd79ba5d7f33222dfc4d91d29897545d155f8cf90
+Section: 常用插件
+Description: 解锁CarPlay App限制
+Author: leftyfl1p
+Depiction: https://apt.wxhbts.com/view/10564
+Icon: https://apt.wxhbts.com/icon/%E5%B8%B8%E7%94%A8%E6%8F%92%E4%BB%B6.png
+Name: CarPlay互联
+Sileodepiction: https://apt.wxhbts.com/sileo/10564
+
+Package: com.xx.baiduhook
+Version: 1.0.2
+Architecture: iphoneos-arm64
+Maintainer: x✨
+Installed-Size: 356
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: debs/百度地图1.02.deb
+Size: 124518
+MD5sum: d0cb211557aeec5a9b9ee6934154aeda
+SHA1: 29d5d239c353e3658169fb214dd5b38a873800d7
+SHA256: 8cf2629077db9a092a80181dbbc822c0807e773d082bf1d6b4af4606558099bd
+Section: Tweaks
+Description: 功能默认开启 | 移除一些无用的悬浮 广告 板块 移除底部tab | 如果需要某功能 可以长按设置界面1-2秒出菜单自行关闭 || 1.0.2更新内容：新版支持
+Author: x✨
+Name: 百度地图1.02
+
+Package: com.yourepo.cydiageek.byelowpoweralert
+Version: 1.0.1
+Architecture: iphoneos-arm64e
+Maintainer: CydiaGeek <lucaluca86@aol.com>
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate
+Filename: debs/移除低电量提示_1.0.1.deb
+Size: 4326
+MD5sum: 7167cbbb9db8ee3ab4177782c992f934
+SHA1: c6e5db0dfaa6fa16ced94066ccd93b7b0ce1e8a0
+SHA256: 5f7be18bc64904dd6731fd612654200454757ff386bfac6f34d78d185db86424
+Section: Tweaks
+Description: Disable Low Power Alert!
+Author: CydiaGeek <lucaluca86@aol.com>
+Name: 移除低电量提示_1.0.1
+
+Package: com.zaka.jibocleaner
+Version: 1.2.2
+Architecture: iphoneos-arm64e
+Maintainer: 季伯腾
+Installed-Size: 1516
+Depends: firmware (>= 15.0)
+Filename: debs/清道夫.deb
+Size: 944972
+MD5sum: c21ab905377f99ca2acf656e70a1bb2a
+SHA1: 13ff423764c20ae1088d12aff8673de2c858666f
+SHA256: 46c8fc2e70fccb0661ce4a66da2f0595a9ac173428592157297fad98b1f3ef7a
+Section: Utilities
+Description: 全盘扫描清理工具（IPA/DEB/缓存/日志/孤儿容器/残留插件/dpkg缓存/重复文件），支持后台续扫
+Author: 季伯腾
+Name: 清道夫
+
+Package: dev.traurige.eneko
+Version: 1.4
+Architecture: iphoneos-arm64
+Maintainer: Traurige <hello@traurige.dev>
+Installed-Size: 400
+Depends: firmware (>= 14.0), mobilesubstrate, preferenceloader, com.mrgcgamer.libgcuniversal
+Conflicts: love.litten.eneko
+Filename: debs/Eneko_1.4.deb
+Size: 29412
+MD5sum: 5f8443d3c14f4aae25ca21afcfbbd111
+SHA1: d6058f80495ba85ed95dbe2fdd16b157cd9a0cdc
+SHA256: 4de3760346d7c2baed4f200f38c60e1d2ae735406ec62b27ed3f45f9831f1eb1
+Section: Tweaks
+Description: Live wallpapers for iOS
+Author: Traurige <hello@traurige.dev>
+Name: Eneko_1.4
+
+Package: ellekit
+Version: 1.2-3
+Architecture: iphoneos-arm64e
+Maintainer: Dhinak G <dhinak@dhinak.net>
+Conflicts: com.ex.substitute, org.coolstar.libhooker, science.xnu.substitute, mobilesubstrate, com.saurik.substrate.safemode
+Breaks: com.opa334.libsandy (<= 1.1.6-3)
+Replaces: com.ex.libsubstitute, org.coolstar.libhooker, mobilesubstrate
+Provides: mobilesubstrate (= 99), org.coolstar.libhooker (= 1.6.9)
+Filename: debs/ellekit_1.2-3.deb
+Size: 129744
+MD5sum: f1a6aa32ef2afa1b1c2052af215e69d8
+SHA1: 8fc9d09a26a48693b9bf03f8709d25120770763f
+SHA256: 84a8a777c5069e112991fe146c53a014ea3765017d4223649e265df2c00d581d
+Section: Tweak Injection
+Priority: optional
+Description: ElleKit tweak injection libraries and loader
+Author: Evelyn
+Icon: https://ellekit.space/logos/logo.png
+Name: ellekit_1.2-3
+
+Package: hongguofn.roothide
+Version: 2.3.1
+Architecture: iphoneos-arm64e
+Maintainer: Junhong
+Installed-Size: 15032
+Filename: debs/红果净化.deb
+Size: 7652330
+MD5sum: a5cf9d6f05d03e5019f9e3fa5eb719a2
+SHA1: ede2a5dd38e3de1771ff5178b8a8580000bb0b68
+SHA256: 01751ecd54a8780e6281855cf56e2d4fa7f203b0040b5c9cf40353aea56c16a2
+Section: Tweaks
+Description: 适用于红果短剧与红果漫剧，支持液态玻璃底栏、界面净化、广告控制、播放增强与视频保存。
+Author: Junhong
+Name: 红果净化
+
+Package: iya.banana.iphoneduoicon
+Version: 1.0.9~beta8
+Architecture: iphoneos-arm64
+Maintainer: Banana
+Installed-Size: 4476
+Depends: firmware (>= 15.0), firmware (<< 27.0), mobilesubstrate, preferenceloader
+Suggests: iya.banana.audioservice (>= 1.0.4)
+Conflicts: com.82flex.singlevpn
+Filename: debs/Duo_1.0.9~beta8_原版.deb
+Size: 782384
+MD5sum: 4a9578fab397fe737ba3345b9d9d757d
+SHA1: b5aa2211ba7db52e8bc4c264f78748d99f776577
+SHA256: a33fe6c920cf7bdc97771936bcefd0ccbe75aeded84a063b86782fb2008f45c4
+Section: Tweaks
+Description: Customizable glass status bar capsules with weather, media, notifications and mini Dock.
+Author: Banana
+Name: Duo_1.0.9~beta8_原版
+
+Package: iya.banana.iphoneduoicon
+Version: 999
+Architecture: iphoneos-arm64
+Maintainer: Banana
+Installed-Size: 4476
+Depends: firmware (>= 15.0), firmware (<< 27.0), mobilesubstrate, preferenceloader
+Suggests: iya.banana.audioservice (>= 1.0.4)
+Conflicts: com.82flex.singlevpn
+Filename: debs/Duo+修改版_999.deb
+Size: 877926
+MD5sum: d288f71d41c76aeeeb442f4f10fd0656
+SHA1: de6e26a35815ae569c3ad45e547fa17216ee7454
+SHA256: 99c862ca9b1e095be6604faa032864a71b851ceb9b73562373ec372cc960e319
+Section: Tweaks
+Description: Customizable glass status bar capsules with weather, media, notifications and mini Dock.
+Author: Banana
+Name: Duo+修改版_999
+
+Package: jp.akusio.backgrounderaction15s
+Version: 0.1.0
+Architecture: iphoneos-arm64e
+Maintainer: @akusio_RR
+Installed-Size: 340
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate, com.opa334.ccsupport
+Conflicts: jp.akusio.backgrounderaction15
+Replaces: jp.akusio.backgrounderaction15
+Provides: jp.akusio.backgrounderaction15
+Filename: debs/真后台.deb
+Size: 17374
+MD5sum: 1a45155bd6a0ed884a5f458efc414042
+SHA1: 8528059fd0dff58037718ce06c12b7b1899d8664
+SHA256: f39b41149896db5c0b824766dcc2cc1b220636a6cc09260fc8ebdbe6a9a6e493
+Section: 控制中心
+Description: 控制中心真后台模块
+ * 设置-控制中心添加模块
+ * 在应用内开启模块应用将真后台，返回其他界面仍然运行
+ * Add "Toggle Background Mode" action to ControlCenter.
+Author: @akusio_RR
+Icon: https://TrollStoreX.Github.io/sileodepiction/repo_pic/BackgrounderAction15.png
+Name: 真后台
+Sileodepiction: https://TrollStoreX.Github.io/sileodepiction/BackgrounderAction15/js.json
+
+Package: local.amap.twotabs
+Version: 1.0
+Architecture: iphoneos-arm64e
+Maintainer: 祁厅长
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate
+Filename: debs/高德_1.0.deb
+Size: 154912
+MD5sum: 597ba7c794e8b02f0360274dc7217948
+SHA1: d90710e71105bd266a243a61338cf306fd4c288a
+SHA256: 8b2d60ecf19a364e6e422d4af8186a823d6ac25066c8b8802a1c6bb936ee16e7
+Section: 你的iPhone不止于此
+Description: 人民的高德，不忘初心砥砺前行
+Author: 祁厅长
+Icon: https://qi-ting-zhang.github.io/sileo/images/icon/rmdgd.png
+Name: 高德_1.0
+Sileodepiction: https://qi-ting-zhang.github.io/sileo/sileodepiction/rmdgd.json
+
+Package: netskao.BlockAppsCreateAlbum
+Version: 1.1.2
+Architecture: iphoneos-arm64e
+Maintainer: Nets
+Installed-Size: 19660
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: debs/禁止自建相册.deb
+Size: 6232
+MD5sum: e8ff13f866a92b806dda8e2419dbe425
+SHA1: eb709609949f5a7488dafeec35bf8434b909ed49
+SHA256: 9ca4085a9a69eafeab20c98f83254a8ff15388dac6943ed5052062caa45d74a1
+Section: Netskao-Tweaks
+Description: 阻止应用创建自己的相册
+Author: Netskao
+Icon: https://TrollStoreX.Github.io/sileodepiction/repo_pic/photo.png
+Name: 禁止自建相册
+
+Package: org.coolstar.sileo
+Version: 2.5.1+17
+Architecture: iphoneos-arm64e
+Maintainer: Amy While <me@anamy.gay>
+Depends: firmware (>= 15.0), coreutils (>= 8.30-1), dpkg (>= 1.19.4-1), apt (>= 1.8.2), libzstd1
+Filename: debs/Sileo+.deb
+Size: 3090520
+MD5sum: 7c18d5de3ca7755f12faa0501c52d4fb
+SHA1: ce8315e9ec9030fe1497caefbea726944d68b2e0
+SHA256: 122e6b534eb188e33363e9e0ddc8bd6675848c9a591d048ff006dbb501aae792
+Section: Packaging
+Description: A modern APT package manager frontend
+Author: Amy While <me@anamy.gay>
+Icon: https://getsileo.app/img/icon.png
+Name: Sileo+
+Sileodepiction: https://featuredpage.getsileo.app/depiction.json
+
+Package: org.coolstar.sileo
+Version: 2.5.1-16
+Architecture: iphoneos-arm64e
+Maintainer: wwg151 <wwg151@users.noreply.github.com>
+Depends: firmware (>= 11.0), firmware(>=12.2) | org.swift.libswift (>=5.0), coreutils (>= 8.30-1), dpkg (>= 1.19.4-1), apt (>= 1.8.2), libzstd1
+Filename: debs/sileo_2.5.1-16.deb
+Size: 3429724
+MD5sum: 472e2beda3617606b39b1a8742acb0f5
+SHA1: e220d5c9cf5215bb8e183b48d31d7098ab994d85
+SHA256: b944f1e35f9bf313d4413fe1a86eb7c3bdd1d3160bda53b8a365331e60ac629c
+Section: Packaging
+Description: A modern APT package manager frontend
+Author: wwg151 <wwg151@users.noreply.github.com>
+Icon: https://getsileo.app/img/icon.png
+Name: sileo_2.5.1-16
+Sileodepiction: https://featuredpage.getsileo.app/depiction.json
+
+Package: preferenceloader
+Version: 2.4.1
+Architecture: iphoneos-arm64e
+Maintainer: Skitty
+Installed-Size: 452
+Depends: mobilesubstrate, firmware (>= 15.0)
+Conflicts: preferenceloader-legacy
+Replaces: preferenceloader-legacy
+Filename: debs/preferenceloader.deb
+Size: 47364
+MD5sum: b1bc2c8d3c6fb1dc4c7a777b330db7ec
+SHA1: 1ba6931457601c5405db79ac647335b1fffcce03
+SHA256: 13b7cc8dddecee94d5a50425a556934c94bfa1aada7952754677158f0d0c6af4
+Section: System
+Description: A MobileSubstrate-based utility that allows developers to add entries to the Settings application
+Author: Dustin Howett <dustin@howett.net>
+Name: preferenceloader
+
+Package: zhuti.iosios.net.qiannianshoyshuti
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: 百度主题源
+Depends: com.spark.snowboard, com.spark.snowboard.fonts
+Filename: debs/手书体.deb
+Size: 23129096
+MD5sum: 5448da7f42a9de3025da79a26562ce6f
+SHA1: c209892f2ff4b608d00c2559128e5750931dd8cd
+SHA256: c1ac60721f2769a0e8c597997f2e9fd9cc05be529870fb842fb4eb930d913f6f
+Section: 字体素材
+Description: 个人觉得不是很好看的字体，效果看截图，群友需要，所以制作！非常的经典，锁屏字体也换了！很好看！搬运工源群友分享！本字体插件需要滑雪板来生效，非常的简单，对小白来说十分容易，下载本源字体插件后，请去系统设置-Snowboard里选择启用字体，然后注销就可以了，非常简单！主题源下载流量比较大，服务器成本高，有能力的朋友，希望能够捐赠一下，万分感谢！
+Author: 百度主题源
+Icon: https://chinesebuilding.club/pic/zt.png
+Name: 手书体
+Sponsor: 百度主题源
+
