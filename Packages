@@ -492,6 +492,18 @@ Section: 青鸢
 Description: 桌面上直接查看 iPhone 的 App 崩溃报告（.ips）与内核 panic 记录，可点开看原文、一键汇总分享；清空时连系统原始文件一起删除，真正释放空间。不需要重启、不依赖后台。
 Name: 日志抓取
 
+Package: com.qingyuan.residuecleaner
+Version: 1.0.0
+Architecture: iphoneos-arm64e
+Filename: debs/残留清理.deb
+Size: 23628
+MD5sum: b9b24890e2dd6e6ce0d775aee2322e65
+SHA1: b80c383bdda29ec501cdf2b7798c3b1c47c0a73a
+SHA256: fa07831d82a20365c7a4f4eebd4ddb6aa79956889688ab19fe78f24419ba00c8
+Section: 青鸢
+Description: 扫描越狱插件卸载后遗留的 dylib、设置面板、守护进程等残留，对照 dpkg 已安装清单逐项列出，确认后清除；引导层与系统库自动保留。
+Name: 残留清理
+
 Package: com.qinyuan.memdisplay
 Version: 1.0.22
 Architecture: iphoneos-arm64
@@ -635,7 +647,7 @@ Description: 抖音消息防撤回
  * 屏蔽输入状态
  * 无限看闪照
  * 好友交换作弊
- * 插件位于抖音设置�
+ * 插件位于抖音设置内
 Author: vita
 Icon: https://TrollStoreX.Github.io/sileodepiction/Yuki/icon.png
 Name: 抖音防撤回
