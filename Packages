@@ -158,6 +158,28 @@ Description: Troll your speed, but jailbroken.
 Author: Lessica <82flex@gmail.com>
 Name: 悬浮网速
 
+Package: cn.zqbb.fix120hz
+Version: 3.3.3-13
+Architecture: iphoneos-arm64e
+Maintainer: zqbb
+Installed-Size: 5980
+Depends: mobilesubstrate (>= 0.9.5000) , firmware (>= 15.0), preferenceloader, com.opa334.altlist
+Conflicts: cn.zqbb.fix120hz15, com.zqbb.fix120hz, com.zqbb.dynamic120hz
+Filename: debs/Hello120hz.deb
+Size: 1730086
+MD5sum: 26151d56dceeaef5ec42f4e1e4973399
+SHA1: 15bd8a046ad1e9e4e059b180459159b7c4c5c97f
+SHA256: eed97630e540786e709937500a040abc36de5b678ebdab8ea9b8453168f3e45c
+Section: zqbb Tweaks
+Description:
+ - Unlock dynamic refresh rate from 80hz to 120hz
+ - .
+ - 解锁动态刷新率80hz到120hz.
+Author: zqbb
+Icon: https://rootless.002599.xyz/web/icon/cn.zqbb.fix120hz
+Name: Hello120hz
+Sileodepiction: https://rootless.002599.xyz/web/cn.zqbb.fix120hz
+
 Package: com.0xkuj.nopastealerts16
 Version: 1.0.0
 Architecture: iphoneos-arm64
@@ -474,6 +496,30 @@ Author: opa334
 Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=ccsupportDp
 Name: ccsupport
 
+Package: com.promotion.120hz
+Version: 1.0.0-76+debug
+Architecture: iphoneos-arm64e
+Maintainer: 小白
+Installed-Size: 180
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate
+Conflicts: com.promotion120
+Filename: debs/Promotion.120hz.deb
+Size: 16560
+MD5sum: 434085ca58cc7f7f048ce783ef4e8890
+SHA1: 914d7c5f48d458503436060a03a7264c9d9826f3
+SHA256: 02fbed0bf9a1dfa3eaf34060564c0768e0cba84b0a7c045804d34a0161619599
+Section: 120hz
+Description: 强制全局 120Hz ProMotion 刷新率，解除系统 80Hz 限制
+ * 支持 Rootless、RootHide 越狱
+ * 支持 NathanLR、BootStrap 半越狱
+ * 支持 iPhone 13 Pro 及以上 ProMotion 设备
+Tag: supports::roothide
+Author: 无尽伤痛都锁进黑夜
+Icon: https://TrollStoreX.Github.io/sileodepiction/120hz/icon.png
+Name: Promotion.120hz
+Sileodepiction: https://TrollStoreX.Github.io/sileodepiction/120hz/js.json
+
 Package: com.qingyuan.applogcatcher
 Version: 1.1.11
 Architecture: iphoneos-arm64e
@@ -644,7 +690,7 @@ Description: 抖音消息防撤回
  * 屏蔽输入状态
  * 无限看闪照
  * 好友交换作弊
- * 插件位于抖音设置�
+ * 插件位于抖音设置内
 Author: vita
 Icon: https://TrollStoreX.Github.io/sileodepiction/Yuki/icon.png
 Name: 抖音防撤回
